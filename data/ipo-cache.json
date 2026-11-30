@@ -213,7 +213,7 @@
       "name": "우리투자스팩1호",
       "subscriptionStart": "2026-12-02",
       "subscriptionEnd": "2026-12-03",
-      "confirmedPrice": null,
+      "confirmedPrice": 2000,
       "priceBandLow": null,
       "priceBandHigh": null,
       "underwriter": "",
@@ -229,12 +229,12 @@
       "name": "엔키화이트햇",
       "subscriptionStart": "2026-12-01",
       "subscriptionEnd": "2026-12-02",
-      "confirmedPrice": null,
+      "confirmedPrice": 16500,
       "priceBandLow": null,
       "priceBandHigh": null,
       "underwriter": "",
       "competitionRatio": "신영증권",
-      "listingDate": null,
+      "listingDate": "2026-12-11",
       "refundDate": "2026-12-04",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2343&l=&page=1",
       "status": "청약예정",
@@ -269,7 +269,7 @@
       "listingDate": "2026-11-30",
       "refundDate": "2026-11-23",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2352&l=&page=1",
-      "status": "상장예정",
+      "status": "상장완료",
       "calculator": null
     },
     {
@@ -481,6 +481,6 @@
       "calculator": null
     }
   ],
-  "fetchedAt": "2026-11-29T22:25:29.790Z",
+  "fetchedAt": "2026-11-30T20:43:50.185Z",
   "totalCount": 30
 }

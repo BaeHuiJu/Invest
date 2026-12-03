@@ -17,6 +17,22 @@
       "calculator": null
     },
     {
+      "id": "2365",
+      "name": "BNK스팩4호",
+      "subscriptionStart": "2027-01-11",
+      "subscriptionEnd": "2027-01-12",
+      "confirmedPrice": null,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "underwriter": "",
+      "competitionRatio": "BNK투자증권",
+      "listingDate": null,
+      "refundDate": "2027-01-14",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2365&l=&page=1",
+      "status": "청약예정",
+      "calculator": null
+    },
+    {
       "id": "2364",
       "name": "범한메카텍(구.두산메카텍)",
       "subscriptionStart": "2026-12-17",
@@ -216,8 +232,8 @@
       "confirmedPrice": 2000,
       "priceBandLow": null,
       "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "우리투자증권",
+      "underwriter": "우리투자증권",
+      "competitionRatio": "145.33",
       "listingDate": null,
       "refundDate": "2026-12-07",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2354&l=&page=1",
@@ -232,12 +248,12 @@
       "confirmedPrice": 16500,
       "priceBandLow": null,
       "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "신영증권",
+      "underwriter": "신영증권",
+      "competitionRatio": "523.63:1",
       "listingDate": "2026-12-11",
       "refundDate": "2026-12-04",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2343&l=&page=1",
-      "status": "청약중",
+      "status": "상장예정",
       "calculator": null
     },
     {
@@ -253,7 +269,7 @@
       "listingDate": "2026-12-03",
       "refundDate": "2026-11-27",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2357&l=&page=1",
-      "status": "상장예정",
+      "status": "상장완료",
       "calculator": null
     },
     {
@@ -463,24 +479,8 @@
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2333&l=&page=1",
       "status": "상장완료",
       "calculator": null
-    },
-    {
-      "id": "2328",
-      "name": "인텔리빅스",
-      "subscriptionStart": "2026-10-21",
-      "subscriptionEnd": "2026-10-22",
-      "confirmedPrice": 9000,
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "underwriter": "미래에셋증권",
-      "competitionRatio": "1410.87:1",
-      "listingDate": "2026-10-30",
-      "refundDate": "2026-10-26",
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1",
-      "status": "상장완료",
-      "calculator": null
     }
   ],
-  "fetchedAt": "2026-12-02T13:27:25.102Z",
+  "fetchedAt": "2026-12-03T17:43:56.465Z",
   "totalCount": 30
 }

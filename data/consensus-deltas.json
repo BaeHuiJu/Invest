@@ -248,12 +248,12 @@
         "ticker": "PFE",
         "name": "Pfizer Inc.",
         "market": "us",
-        "brokerCount": 3,
-        "avgUpside": 20.1,
-        "avgTargetPrice": 34.7,
+        "brokerCount": 2,
+        "avgUpside": 21.3,
+        "avgTargetPrice": 35,
         "currentPrice": 28.86,
-        "entryScore": 39,
-        "reportCount": 3
+        "entryScore": 33,
+        "reportCount": 2
       },
       {
         "ticker": "KO",
@@ -446,23 +446,23 @@
         "ticker": "BAC",
         "name": "Bank of America Corporation",
         "market": "us",
-        "brokerCount": 3,
-        "avgUpside": 35.3,
-        "avgTargetPrice": 63.3,
+        "brokerCount": 2,
+        "avgUpside": 30.3,
+        "avgTargetPrice": 61,
         "currentPrice": 46.8,
-        "entryScore": 59,
-        "reportCount": 3
+        "entryScore": 48,
+        "reportCount": 2
       },
       {
         "ticker": "C",
         "name": "Citigroup Inc.",
         "market": "us",
-        "brokerCount": 7,
-        "avgUpside": 26.9,
-        "avgTargetPrice": 148,
+        "brokerCount": 6,
+        "avgUpside": 26.1,
+        "avgTargetPrice": 147,
         "currentPrice": 116.59,
-        "entryScore": 59,
-        "reportCount": 7
+        "entryScore": 58,
+        "reportCount": 6
       },
       {
         "ticker": "AXP",
@@ -524,10 +524,10 @@
         "name": "Chevron Corporation",
         "market": "us",
         "brokerCount": 4,
-        "avgUpside": 18.1,
-        "avgTargetPrice": 250.8,
+        "avgUpside": 21.2,
+        "avgTargetPrice": 257.3,
         "currentPrice": 212.31,
-        "entryScore": 44,
+        "entryScore": 47,
         "reportCount": 4
       },
       {
@@ -5654,6 +5654,39 @@
             "reportCount": {
               "old": 3,
               "new": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "ticker": "TGT",
+          "name": "Target Corporation",
+          "fields": {
+            "brokerCount": {
+              "old": 4,
+              "new": 3
+            },
+            "avgUpside": {
+              "old": 11.4,
+              "new": 11.2
+            },
+            "entryScore": {
+              "old": 38,
+              "new": 31
+            },
+            "avgTargetPrice": {
+              "old": 197,
+              "new": 196.7
+            },
+            "reportCount": {
+              "old": 4,
+              "new": 3
             }
           }
         }

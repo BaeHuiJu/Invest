@@ -193,22 +193,6 @@
       "calculator": null
     },
     {
-      "id": "2359",
-      "name": "마더스제약",
-      "subscriptionStart": "2026-12-08",
-      "subscriptionEnd": "2026-12-09",
-      "confirmedPrice": null,
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "KB증권,NH투자증권",
-      "listingDate": null,
-      "refundDate": "2026-12-11",
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2359&l=&page=1",
-      "status": "청약예정",
-      "calculator": null
-    },
-    {
       "id": "2354",
       "name": "우리투자스팩1호",
       "subscriptionStart": "2026-12-02",
@@ -479,8 +463,24 @@
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1",
       "status": "상장완료",
       "calculator": null
+    },
+    {
+      "id": "2322",
+      "name": "티앤이코리아",
+      "subscriptionStart": "2026-10-20",
+      "subscriptionEnd": "2026-10-21",
+      "confirmedPrice": 15300,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "underwriter": "신한투자증권",
+      "competitionRatio": "1253.39:1",
+      "listingDate": "2026-10-29",
+      "refundDate": "2026-10-23",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1",
+      "status": "상장완료",
+      "calculator": null
     }
   ],
-  "fetchedAt": "2026-12-06T22:35:18.426Z",
+  "fetchedAt": "2026-12-07T05:46:08.838Z",
   "totalCount": 30
 }

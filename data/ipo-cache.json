@@ -33,6 +33,22 @@
       "calculator": null
     },
     {
+      "id": "2361",
+      "name": "이나인페이",
+      "subscriptionStart": "2027-01-19",
+      "subscriptionEnd": "2027-01-20",
+      "confirmedPrice": null,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "underwriter": "",
+      "competitionRatio": "한국투자증권",
+      "listingDate": null,
+      "refundDate": "2027-01-22",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2361&l=&page=1",
+      "status": "청약예정",
+      "calculator": null
+    },
+    {
       "id": "2360",
       "name": "태석광학",
       "subscriptionStart": "2027-01-18",
@@ -77,22 +93,6 @@
       "listingDate": null,
       "refundDate": "2026-12-22",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1",
-      "status": "청약예정",
-      "calculator": null
-    },
-    {
-      "id": "2361",
-      "name": "이나인페이",
-      "subscriptionStart": "2026-12-16",
-      "subscriptionEnd": "2026-12-17",
-      "confirmedPrice": null,
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "한국투자증권",
-      "listingDate": null,
-      "refundDate": "2026-12-21",
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2361&l=&page=1",
       "status": "청약예정",
       "calculator": null
     },
@@ -165,12 +165,12 @@
       "name": "인터엑스",
       "subscriptionStart": "2026-12-09",
       "subscriptionEnd": "2026-12-10",
-      "confirmedPrice": null,
+      "confirmedPrice": 8000,
       "priceBandLow": null,
       "priceBandHigh": null,
       "underwriter": "",
       "competitionRatio": "한국투자증권,BNK투자증권",
-      "listingDate": null,
+      "listingDate": "2026-12-21",
       "refundDate": "2026-12-14",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2353&l=&page=1",
       "status": "청약예정",
@@ -181,12 +181,12 @@
       "name": "다비오",
       "subscriptionStart": "2026-12-09",
       "subscriptionEnd": "2026-12-10",
-      "confirmedPrice": null,
+      "confirmedPrice": 10000,
       "priceBandLow": null,
       "priceBandHigh": null,
       "underwriter": "",
       "competitionRatio": "대신증권",
-      "listingDate": null,
+      "listingDate": "2026-12-18",
       "refundDate": "2026-12-14",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2358&l=&page=1",
       "status": "청약예정",
@@ -481,6 +481,6 @@
       "calculator": null
     }
   ],
-  "fetchedAt": "2026-12-07T21:17:26.911Z",
+  "fetchedAt": "2026-12-08T09:27:14.749Z",
   "totalCount": 30
 }

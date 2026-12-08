@@ -435,12 +435,12 @@
         "ticker": "TGT",
         "name": "Target Corporation",
         "market": "us",
-        "brokerCount": 4,
-        "avgUpside": 11.4,
-        "avgTargetPrice": 197,
+        "brokerCount": 3,
+        "avgUpside": 11.2,
+        "avgTargetPrice": 196.7,
         "currentPrice": 176.84,
-        "entryScore": 38,
-        "reportCount": 4
+        "entryScore": 31,
+        "reportCount": 3
       },
       {
         "ticker": "BAC",
@@ -5687,6 +5687,1056 @@
             "reportCount": {
               "old": 4,
               "new": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "added": [
+        {
+          "ticker": "NET",
+          "name": "Cloudflare, Inc.",
+          "market": "us",
+          "brokerCount": 3,
+          "avgUpside": 10.6,
+          "avgTargetPrice": 400.7,
+          "currentPrice": 362.3,
+          "entryScore": 30,
+          "reportCount": 3
+        },
+        {
+          "ticker": "HON",
+          "name": "Honeywell International Inc.",
+          "market": "us",
+          "brokerCount": 2,
+          "avgUpside": 16.8,
+          "avgTargetPrice": 269,
+          "currentPrice": 230.25,
+          "entryScore": 29,
+          "reportCount": 2
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "ticker": "AMAT",
+          "name": "Applied Materials, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 85.9,
+              "new": 73.9
+            },
+            "entryScore": {
+              "old": 76,
+              "new": 70
+            },
+            "avgTargetPrice": {
+              "old": 597.9,
+              "new": 542.6
+            },
+            "currentPrice": {
+              "old": 321.6,
+              "new": 312.06
+            }
+          }
+        },
+        {
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "fields": {
+            "brokerCount": {
+              "old": 6,
+              "new": 4
+            },
+            "avgUpside": {
+              "old": 7.4,
+              "new": 8.5
+            },
+            "entryScore": {
+              "old": 41,
+              "new": 35
+            },
+            "avgTargetPrice": {
+              "old": 188.8,
+              "new": 191.8
+            },
+            "currentPrice": {
+              "old": 175.88,
+              "new": 176.77
+            },
+            "reportCount": {
+              "old": 6,
+              "new": 4
+            }
+          }
+        },
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 10.6,
+              "new": 5.7
+            },
+            "entryScore": {
+              "old": 37,
+              "new": 33
+            },
+            "avgTargetPrice": {
+              "old": 382.5,
+              "new": 369.5
+            },
+            "currentPrice": {
+              "old": 345.87,
+              "new": 349.46
+            }
+          }
+        },
+        {
+          "ticker": "MSFT",
+          "name": "Microsoft Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 47.7,
+              "new": 49.1
+            },
+            "entryScore": {
+              "old": 89,
+              "new": 70
+            },
+            "avgTargetPrice": {
+              "old": 664.6,
+              "new": 683.9
+            },
+            "currentPrice": {
+              "old": 450,
+              "new": 458.57
+            }
+          }
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 36.2,
+              "new": 40.3
+            },
+            "entryScore": {
+              "old": 71,
+              "new": 70
+            },
+            "avgTargetPrice": {
+              "old": 388.8,
+              "new": 403.8
+            },
+            "currentPrice": {
+              "old": 285.39,
+              "new": 287.75
+            }
+          }
+        },
+        {
+          "ticker": "AMZN",
+          "name": "Amazon.com, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 35.9,
+              "new": 30.7
+            },
+            "entryScore": {
+              "old": 66,
+              "new": 62
+            },
+            "avgTargetPrice": {
+              "old": 346,
+              "new": 333.5
+            },
+            "currentPrice": {
+              "old": 254.52,
+              "new": 255.26
+            }
+          }
+        },
+        {
+          "ticker": "NVDA",
+          "name": "NVIDIA Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 68.1,
+              "new": 65.6
+            },
+            "avgTargetPrice": {
+              "old": 233.3,
+              "new": 216.7
+            },
+            "currentPrice": {
+              "old": 138.81,
+              "new": 130.87
+            }
+          }
+        },
+        {
+          "ticker": "META",
+          "name": "Meta Platforms, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 37.7,
+              "new": 28.8
+            },
+            "entryScore": {
+              "old": 69,
+              "new": 60
+            },
+            "avgTargetPrice": {
+              "old": 861.4,
+              "new": 837.9
+            },
+            "currentPrice": {
+              "old": 625.7,
+              "new": 650.6
+            }
+          }
+        },
+        {
+          "ticker": "TSLA",
+          "name": "Tesla, Inc.",
+          "fields": {
+            "brokerCount": {
+              "old": 6,
+              "new": 2
+            },
+            "avgUpside": {
+              "old": 13.8,
+              "new": 26.3
+            },
+            "entryScore": {
+              "old": 54,
+              "new": 37
+            },
+            "avgTargetPrice": {
+              "old": 467.5,
+              "new": 465
+            },
+            "currentPrice": {
+              "old": 410.65,
+              "new": 368.12
+            },
+            "reportCount": {
+              "old": 6,
+              "new": 2
+            }
+          }
+        },
+        {
+          "ticker": "AVGO",
+          "name": "Broadcom Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 58.4,
+              "new": 62.8
+            },
+            "avgTargetPrice": {
+              "old": 502.5,
+              "new": 505
+            },
+            "currentPrice": {
+              "old": 317.18,
+              "new": 310.22
+            }
+          }
+        },
+        {
+          "ticker": "ORCL",
+          "name": "Oracle Corporation",
+          "fields": {
+            "brokerCount": {
+              "old": 4,
+              "new": 6
+            },
+            "avgUpside": {
+              "old": 161.7,
+              "new": 158.1
+            },
+            "entryScore": {
+              "old": 91,
+              "new": 70
+            },
+            "avgTargetPrice": {
+              "old": 255.3,
+              "new": 244.7
+            },
+            "currentPrice": {
+              "old": 97.52,
+              "new": 94.8
+            },
+            "reportCount": {
+              "old": 4,
+              "new": 6
+            }
+          }
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron Technology, Inc.",
+          "fields": {
+            "brokerCount": {
+              "old": 5,
+              "new": 6
+            },
+            "avgUpside": {
+              "old": 73.3,
+              "new": 89.2
+            },
+            "avgTargetPrice": {
+              "old": 1260,
+              "new": 1283.3
+            },
+            "currentPrice": {
+              "old": 727.08,
+              "new": 678.12
+            },
+            "reportCount": {
+              "old": 5,
+              "new": 6
+            }
+          }
+        },
+        {
+          "ticker": "PANW",
+          "name": "Palo Alto Networks, Inc.",
+          "fields": {
+            "brokerCount": {
+              "old": 2,
+              "new": 4
+            },
+            "avgUpside": {
+              "old": 10,
+              "new": 13.3
+            },
+            "entryScore": {
+              "old": 23,
+              "new": 40
+            },
+            "avgTargetPrice": {
+              "old": 513.5,
+              "new": 515.5
+            },
+            "currentPrice": {
+              "old": 466.61,
+              "new": 455.14
+            },
+            "reportCount": {
+              "old": 2,
+              "new": 4
+            }
+          }
+        },
+        {
+          "ticker": "BAC",
+          "name": "Bank of America Corporation",
+          "fields": {
+            "brokerCount": {
+              "old": 2,
+              "new": 4
+            },
+            "avgUpside": {
+              "old": 30.3,
+              "new": 35.9
+            },
+            "entryScore": {
+              "old": 48,
+              "new": 60
+            },
+            "avgTargetPrice": {
+              "old": 61,
+              "new": 63.3
+            },
+            "currentPrice": {
+              "old": 46.8,
+              "new": 46.54
+            },
+            "reportCount": {
+              "old": 2,
+              "new": 4
+            }
+          }
+        },
+        {
+          "ticker": "LLY",
+          "name": "Eli Lilly and Company",
+          "fields": {
+            "brokerCount": {
+              "old": 8,
+              "new": 7
+            },
+            "avgUpside": {
+              "old": 11.7,
+              "new": 12.2
+            },
+            "entryScore": {
+              "old": 45,
+              "new": 46
+            },
+            "avgTargetPrice": {
+              "old": 1590.4,
+              "new": 1603.3
+            },
+            "currentPrice": {
+              "old": 1424.07,
+              "new": 1428.54
+            },
+            "reportCount": {
+              "old": 8,
+              "new": 7
+            }
+          }
+        },
+        {
+          "ticker": "ABBV",
+          "name": "AbbVie Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 16.3,
+              "new": 16.4
+            },
+            "currentPrice": {
+              "old": 289.55,
+              "new": 289.37
+            }
+          }
+        },
+        {
+          "ticker": "WMT",
+          "name": "Walmart Inc.",
+          "fields": {
+            "brokerCount": {
+              "old": 6,
+              "new": 7
+            },
+            "avgUpside": {
+              "old": 14.5,
+              "new": 15.1
+            },
+            "entryScore": {
+              "old": 52,
+              "new": 48
+            },
+            "avgTargetPrice": {
+              "old": 145.2,
+              "new": 144.7
+            },
+            "currentPrice": {
+              "old": 126.76,
+              "new": 125.72
+            },
+            "reportCount": {
+              "old": 6,
+              "new": 7
+            }
+          }
+        },
+        {
+          "ticker": "KO",
+          "name": "The Coca-Cola Company",
+          "fields": {
+            "avgUpside": {
+              "old": 6.8,
+              "new": 9
+            },
+            "entryScore": {
+              "old": 45,
+              "new": 43
+            },
+            "avgTargetPrice": {
+              "old": 102.2,
+              "new": 105
+            },
+            "currentPrice": {
+              "old": 95.72,
+              "new": 96.34
+            }
+          }
+        },
+        {
+          "ticker": "DE",
+          "name": "Deere & Company",
+          "fields": {
+            "avgUpside": {
+              "old": 15.6,
+              "new": 19.6
+            },
+            "entryScore": {
+              "old": 42,
+              "new": 45
+            },
+            "avgTargetPrice": {
+              "old": 774.5,
+              "new": 790.8
+            },
+            "currentPrice": {
+              "old": 670.16,
+              "new": 661.22
+            }
+          }
+        },
+        {
+          "ticker": "BA",
+          "name": "The Boeing Company",
+          "fields": {
+            "avgUpside": {
+              "old": 37,
+              "new": 39.7
+            },
+            "entryScore": {
+              "old": 67,
+              "new": 70
+            },
+            "avgTargetPrice": {
+              "old": 232.1,
+              "new": 230.4
+            },
+            "currentPrice": {
+              "old": 169.49,
+              "new": 164.99
+            }
+          }
+        },
+        {
+          "ticker": "CVX",
+          "name": "Chevron Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 21.2,
+              "new": 21.3
+            },
+            "currentPrice": {
+              "old": 212.31,
+              "new": 212.02
+            }
+          }
+        },
+        {
+          "ticker": "SNOW",
+          "name": "Snowflake Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 54.5,
+              "new": 60.3
+            },
+            "entryScore": {
+              "old": 70,
+              "new": 77
+            },
+            "currentPrice": {
+              "old": 293.19,
+              "new": 282.53
+            }
+          }
+        },
+        {
+          "ticker": "GS",
+          "name": "The Goldman Sachs Group, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 25.7,
+              "new": 28.5
+            },
+            "entryScore": {
+              "old": 36,
+              "new": 43
+            },
+            "currentPrice": {
+              "old": 819.5,
+              "new": 801.5
+            }
+          }
+        },
+        {
+          "ticker": "C",
+          "name": "Citigroup Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 26.1,
+              "new": 27.6
+            },
+            "entryScore": {
+              "old": 58,
+              "new": 61
+            },
+            "currentPrice": {
+              "old": 116.59,
+              "new": 115.24
+            }
+          }
+        },
+        {
+          "ticker": "JNJ",
+          "name": "Johnson & Johnson",
+          "fields": {
+            "avgUpside": {
+              "old": 6.3,
+              "new": 6.5
+            },
+            "currentPrice": {
+              "old": 268.29,
+              "new": 267.91
+            }
+          }
+        },
+        {
+          "ticker": "HD",
+          "name": "The Home Depot, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 11.6,
+              "new": 13.1
+            },
+            "entryScore": {
+              "old": 45,
+              "new": 49
+            },
+            "currentPrice": {
+              "old": 356.79,
+              "new": 352.2
+            }
+          }
+        },
+        {
+          "ticker": "COST",
+          "name": "Costco Wholesale Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 11.9,
+              "new": 12.7
+            },
+            "entryScore": {
+              "old": 38,
+              "new": 41
+            },
+            "currentPrice": {
+              "old": 1105.04,
+              "new": 1096.73
+            }
+          }
+        },
+        {
+          "ticker": "NFLX",
+          "name": "Netflix, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 42.6,
+              "new": 40.2
+            },
+            "currentPrice": {
+              "old": 57.98,
+              "new": 58.98
+            }
+          }
+        },
+        {
+          "ticker": "CRM",
+          "name": "Salesforce, Inc.",
+          "fields": {
+            "currentPrice": {
+              "old": 180.23,
+              "new": 180.21
+            }
+          }
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 10.9,
+              "new": 10.3
+            },
+            "entryScore": {
+              "old": 45,
+              "new": 44
+            },
+            "currentPrice": {
+              "old": 430.97,
+              "new": 433.56
+            }
+          }
+        },
+        {
+          "ticker": "BX",
+          "name": "Blackstone Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 24.5,
+              "new": 26.9
+            },
+            "entryScore": {
+              "old": 52,
+              "new": 59
+            },
+            "currentPrice": {
+              "old": 121.88,
+              "new": 119.55
+            }
+          }
+        },
+        {
+          "ticker": "UNH",
+          "name": "UnitedHealth Group Incorporated",
+          "fields": {
+            "avgUpside": {
+              "old": 32.2,
+              "new": 33.5
+            },
+            "entryScore": {
+              "old": 63,
+              "new": 66
+            },
+            "currentPrice": {
+              "old": 362.16,
+              "new": 358.6
+            }
+          }
+        },
+        {
+          "ticker": "COP",
+          "name": "ConocoPhillips",
+          "fields": {
+            "avgUpside": {
+              "old": 14.1,
+              "new": 15.2
+            },
+            "entryScore": {
+              "old": 40,
+              "new": 43
+            },
+            "currentPrice": {
+              "old": 137.33,
+              "new": 136.01
+            }
+          }
+        },
+        {
+          "ticker": "PLTR",
+          "name": "Palantir Technologies Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 39.4,
+              "new": 39.7
+            },
+            "entryScore": {
+              "old": 55,
+              "new": 63
+            },
+            "currentPrice": {
+              "old": 177.92,
+              "new": 177.56
+            }
+          }
+        },
+        {
+          "ticker": "SCHW",
+          "name": "The Charles Schwab Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 42.2,
+              "new": 40.1
+            },
+            "entryScore": {
+              "old": 75,
+              "new": 73
+            },
+            "currentPrice": {
+              "old": 89.89,
+              "new": 91.2
+            }
+          }
+        },
+        {
+          "ticker": "MRK",
+          "name": "Merck & Co., Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 18.4,
+              "new": 19.6
+            },
+            "entryScore": {
+              "old": 51,
+              "new": 52
+            },
+            "currentPrice": {
+              "old": 144.56,
+              "new": 143.05
+            }
+          }
+        },
+        {
+          "ticker": "PFE",
+          "name": "Pfizer Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 21.3,
+              "new": 21
+            },
+            "entryScore": {
+              "old": 33,
+              "new": 32
+            },
+            "currentPrice": {
+              "old": 28.86,
+              "new": 28.92
+            }
+          }
+        },
+        {
+          "ticker": "AMGN",
+          "name": "Amgen Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 10.4,
+              "new": 11.3
+            },
+            "entryScore": {
+              "old": 30,
+              "new": 31
+            },
+            "currentPrice": {
+              "old": 485.35,
+              "new": 481.26
+            }
+          }
+        },
+        {
+          "ticker": "GILD",
+          "name": "Gilead Sciences, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 8.6,
+              "new": 9.6
+            },
+            "entryScore": {
+              "old": 36,
+              "new": 37
+            },
+            "currentPrice": {
+              "old": 174.92,
+              "new": 173.35
+            }
+          }
+        },
+        {
+          "ticker": "MCD",
+          "name": "McDonald's Corporation",
+          "fields": {
+            "brokerCount": {
+              "old": 4,
+              "new": 3
+            },
+            "avgUpside": {
+              "old": 13.9,
+              "new": 16.2
+            },
+            "entryScore": {
+              "old": 40,
+              "new": 35
+            },
+            "avgTargetPrice": {
+              "old": 324.3,
+              "new": 330
+            },
+            "currentPrice": {
+              "old": 284.64,
+              "new": 284.07
+            },
+            "reportCount": {
+              "old": 4,
+              "new": 3
+            }
+          }
+        },
+        {
+          "ticker": "SBUX",
+          "name": "Starbucks Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 13.8,
+              "new": 14
+            },
+            "currentPrice": {
+              "old": 109.37,
+              "new": 109.24
+            }
+          }
+        },
+        {
+          "ticker": "CAT",
+          "name": "Caterpillar Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 46.6,
+              "new": 52.5
+            },
+            "entryScore": {
+              "old": 57,
+              "new": 65
+            },
+            "currentPrice": {
+              "old": 586.44,
+              "new": 563.69
+            }
+          }
+        },
+        {
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 41.6,
+              "new": 52.1
+            },
+            "avgTargetPrice": {
+              "old": 639,
+              "new": 652
+            },
+            "currentPrice": {
+              "old": 451.14,
+              "new": 428.69
+            }
+          }
+        },
+        {
+          "ticker": "JPM",
+          "name": "JPMorgan Chase & Co.",
+          "fields": {
+            "avgUpside": {
+              "old": 21.7,
+              "new": 22.8
+            },
+            "entryScore": {
+              "old": 43,
+              "new": 46
+            },
+            "currentPrice": {
+              "old": 317.85,
+              "new": 314.78
+            }
+          }
+        },
+        {
+          "ticker": "NKE",
+          "name": "NIKE, Inc.",
+          "fields": {
+            "avgUpside": {
+              "old": 61.2,
+              "new": 63.8
+            },
+            "entryScore": {
+              "old": 55,
+              "new": 58
+            },
+            "currentPrice": {
+              "old": 34.74,
+              "new": 34.19
+            }
+          }
+        },
+        {
+          "ticker": "XOM",
+          "name": "ExxonMobil Holdings Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 18.9,
+              "new": 19
+            },
+            "currentPrice": {
+              "old": 162.3,
+              "new": 162.15
+            }
+          }
+        },
+        {
+          "ticker": "SLB",
+          "name": "SLB N.V.",
+          "fields": {
+            "avgUpside": {
+              "old": 28,
+              "new": 30.9
+            },
+            "entryScore": {
+              "old": 39,
+              "new": 41
+            },
+            "currentPrice": {
+              "old": 48.43,
+              "new": 47.35
+            }
+          }
+        },
+        {
+          "ticker": "TGT",
+          "name": "Target Corporation",
+          "fields": {
+            "avgUpside": {
+              "old": 11.2,
+              "new": 10.1
+            },
+            "entryScore": {
+              "old": 31,
+              "new": 30
+            },
+            "currentPrice": {
+              "old": 176.84,
+              "new": 178.7
+            }
+          }
+        },
+        {
+          "ticker": "AXP",
+          "name": "American Express Company",
+          "fields": {
+            "avgUpside": {
+              "old": 31.9,
+              "new": 32.1
+            },
+            "entryScore": {
+              "old": 43,
+              "new": 44
+            },
+            "currentPrice": {
+              "old": 309.04,
+              "new": 308.43
+            }
+          }
+        },
+        {
+          "ticker": "DIS",
+          "name": "The Walt Disney Company",
+          "fields": {
+            "brokerCount": {
+              "old": 6,
+              "new": 4
+            },
+            "avgUpside": {
+              "old": 4.7,
+              "new": 3.6
+            },
+            "entryScore": {
+              "old": 39,
+              "new": 31
+            },
+            "avgTargetPrice": {
+              "old": 136.2,
+              "new": 137.8
+            },
+            "currentPrice": {
+              "old": 130.03,
+              "new": 132.94
+            },
+            "reportCount": {
+              "old": 6,
+              "new": 4
             }
           }
         }

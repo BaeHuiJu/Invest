@@ -104,8 +104,8 @@
       "confirmedPrice": 8000,
       "priceBandLow": null,
       "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "삼성증권",
+      "underwriter": "삼성증권",
+      "competitionRatio": "123.88:1",
       "listingDate": "2026-12-24",
       "refundDate": "2026-12-17",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
@@ -120,8 +120,8 @@
       "confirmedPrice": 11500,
       "priceBandLow": null,
       "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "미래에셋증권",
+      "underwriter": "미래에셋증권",
+      "competitionRatio": "1795.57:1",
       "listingDate": "2026-12-23",
       "refundDate": "2026-12-17",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
@@ -136,12 +136,12 @@
       "confirmedPrice": 6000,
       "priceBandLow": null,
       "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "한국투자증권",
+      "underwriter": "한국투자증권",
+      "competitionRatio": "41.38:1",
       "listingDate": "2026-12-22",
       "refundDate": "2026-12-16",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
-      "status": "청약중",
+      "status": "상장예정",
       "calculator": null
     },
     {
@@ -481,6 +481,6 @@
       "calculator": null
     }
   ],
-  "fetchedAt": "2026-12-14T20:18:40.795Z",
+  "fetchedAt": "2026-12-15T17:57:41.368Z",
   "totalCount": 30
 }

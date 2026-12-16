@@ -1,6 +1,22 @@
 {
   "ipos": [
     {
+      "id": "2363",
+      "name": "피지티",
+      "subscriptionStart": "2027-01-26",
+      "subscriptionEnd": "2027-01-27",
+      "confirmedPrice": null,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "underwriter": "",
+      "competitionRatio": "한국투자증권,유안타증권",
+      "listingDate": null,
+      "refundDate": "2027-01-29",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1",
+      "status": "청약예정",
+      "calculator": null
+    },
+    {
       "id": "2364",
       "name": "범한메카텍(구.두산메카텍)",
       "subscriptionStart": "2027-01-25",
@@ -65,6 +81,22 @@
       "calculator": null
     },
     {
+      "id": "2366",
+      "name": "제이앤티지",
+      "subscriptionStart": "2027-01-13",
+      "subscriptionEnd": "2027-01-14",
+      "confirmedPrice": null,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "underwriter": "",
+      "competitionRatio": "대신증권,NH투자증권",
+      "listingDate": null,
+      "refundDate": "2027-01-18",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2366&l=&page=1",
+      "status": "청약예정",
+      "calculator": null
+    },
+    {
       "id": "2365",
       "name": "BNK스팩4호",
       "subscriptionStart": "2027-01-11",
@@ -81,22 +113,6 @@
       "calculator": null
     },
     {
-      "id": "2363",
-      "name": "피지티",
-      "subscriptionStart": "2026-12-17",
-      "subscriptionEnd": "2026-12-18",
-      "confirmedPrice": null,
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "underwriter": "",
-      "competitionRatio": "한국투자증권,유안타증권",
-      "listingDate": null,
-      "refundDate": "2026-12-22",
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2363&l=&page=1",
-      "status": "청약예정",
-      "calculator": null
-    },
-    {
       "id": "2341",
       "name": "제논",
       "subscriptionStart": "2026-12-14",
@@ -109,7 +125,7 @@
       "listingDate": "2026-12-24",
       "refundDate": "2026-12-17",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
-      "status": "청약중",
+      "status": "상장예정",
       "calculator": null
     },
     {
@@ -125,7 +141,7 @@
       "listingDate": "2026-12-23",
       "refundDate": "2026-12-17",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
-      "status": "청약중",
+      "status": "상장예정",
       "calculator": null
     },
     {
@@ -463,24 +479,8 @@
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1",
       "status": "상장완료",
       "calculator": null
-    },
-    {
-      "id": "2323",
-      "name": "크리에이츠",
-      "subscriptionStart": "2026-10-20",
-      "subscriptionEnd": "2026-10-21",
-      "confirmedPrice": 15000,
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "underwriter": "삼성증권",
-      "competitionRatio": "6.92:1",
-      "listingDate": "2026-10-30",
-      "refundDate": "2026-10-23",
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2323&l=&page=1",
-      "status": "상장완료",
-      "calculator": null
     }
   ],
-  "fetchedAt": "2026-12-15T17:57:41.368Z",
+  "fetchedAt": "2026-12-16T09:04:44.042Z",
   "totalCount": 30
 }

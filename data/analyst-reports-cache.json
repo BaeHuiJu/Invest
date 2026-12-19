@@ -1,319 +1,175 @@
 {
-  "generatedAt": "2026-12-18T03:42:10.097Z",
+  "generatedAt": "2026-12-19T03:38:29.425Z",
   "maxDays": 365,
   "reports": [
     {
-      "date": "2026-12-17",
-      "ticker": "032830",
-      "name": "삼성생명",
-      "market": "korea",
-      "broker": "한국투자증권",
-      "analyst": "",
-      "opinion": "매수",
-      "targetPrice": 294560,
-      "currentPrice": 263000,
-      "basePrice": 263000,
-      "basePriceDate": "2026-12-17",
-      "upside": 12,
-      "sourceUrl": "",
-      "reportTitle": "삼성생명 실적 개선 기대",
-      "reasonSummary": "삼성생명 실적 개선 기대. 한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다. 2026-12-17 종가 대비 목표가 괴리는 12%입니다.",
-      "reasonBullets": [
-        "한국투자증권가 2026-12-17에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 263,000원 대비 목표가는 294,560원입니다.",
-        "2026-12-17 종가 263,000원 대비 괴리는 12%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-24",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month1": {
-          "asOfDate": "2027-01-16",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-17",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "003550",
-      "name": "LG",
-      "market": "korea",
-      "broker": "NH투자증권",
-      "analyst": "",
-      "opinion": "적극매수",
-      "targetPrice": 114921,
-      "currentPrice": 101700,
-      "basePrice": 101700,
-      "basePriceDate": "2026-12-17",
-      "upside": 13,
-      "sourceUrl": "",
-      "reportTitle": "LG 실적 개선 기대",
-      "reasonSummary": "LG 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다. 2026-12-17 종가 대비 목표가 괴리는 13%입니다.",
-      "reasonBullets": [
-        "NH투자증권가 2026-12-17에 적극매수 의견과 목표가를 제시했습니다.",
-        "현재가 101,700원 대비 목표가는 114,921원입니다.",
-        "2026-12-17 종가 101,700원 대비 괴리는 13%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-24",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month1": {
-          "asOfDate": "2027-01-16",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-17",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "market": "korea",
-      "broker": "한국투자증권",
-      "analyst": "",
-      "opinion": "Buy",
-      "targetPrice": 1596400,
-      "currentPrice": 1228000,
-      "basePrice": 1228000,
-      "basePriceDate": "2026-12-16",
-      "upside": 30,
-      "sourceUrl": "",
-      "reportTitle": "SK하이닉스 실적 개선 기대",
-      "reasonSummary": "SK하이닉스 실적 개선 기대. 한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다. 2026-12-16 종가 대비 목표가 괴리는 30%입니다.",
-      "reasonBullets": [
-        "한국투자증권가 2026-12-16에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 1,228,000원 대비 목표가는 1,596,400원입니다.",
-        "2026-12-16 종가 1,228,000원 대비 괴리는 30%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-23",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month1": {
-          "asOfDate": "2027-01-15",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-16",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-12-16",
-      "ticker": "096770",
-      "name": "SK이노베이션",
-      "market": "korea",
-      "broker": "미래에셋증권",
-      "analyst": "",
-      "opinion": "매수",
-      "targetPrice": 110432,
-      "currentPrice": 92800,
-      "basePrice": 92800,
-      "basePriceDate": "2026-12-16",
-      "upside": 19,
-      "sourceUrl": "",
-      "reportTitle": "SK이노베이션 실적 개선 기대",
-      "reasonSummary": "SK이노베이션 실적 개선 기대. 미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다. 2026-12-16 종가 대비 목표가 괴리는 19%입니다.",
-      "reasonBullets": [
-        "미래에셋증권가 2026-12-16에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 92,800원 대비 목표가는 110,432원입니다.",
-        "2026-12-16 종가 92,800원 대비 괴리는 19%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-23",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month1": {
-          "asOfDate": "2027-01-15",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-16",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "ticker": "005930",
-      "name": "삼성전자",
-      "market": "korea",
-      "broker": "NH투자증권",
-      "analyst": "",
-      "opinion": "적극매수",
-      "targetPrice": 223250,
-      "currentPrice": 178600,
-      "basePrice": 178600,
-      "basePriceDate": "2026-12-13",
-      "upside": 25,
-      "sourceUrl": "",
-      "reportTitle": "삼성전자 실적 개선 기대",
-      "reasonSummary": "삼성전자 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-12-13 종가 대비 목표가 괴리는 25%입니다.",
-      "reasonBullets": [
-        "NH투자증권가 2026-12-13에 적극매수 의견과 목표가를 제시했습니다.",
-        "현재가 178,600원 대비 목표가는 223,250원입니다.",
-        "2026-12-13 종가 178,600원 대비 괴리는 25%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-20",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month1": {
-          "asOfDate": "2027-01-12",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-13",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "ticker": "373220",
-      "name": "LG에너지솔루션",
-      "market": "korea",
-      "broker": "삼성증권",
-      "analyst": "",
-      "opinion": "Buy",
-      "targetPrice": 424800,
-      "currentPrice": 354000,
-      "basePrice": 354000,
-      "basePriceDate": "2026-12-12",
-      "upside": 20,
-      "sourceUrl": "",
-      "reportTitle": "LG에너지솔루션 실적 개선 기대",
-      "reasonSummary": "LG에너지솔루션 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-12-12 종가 대비 목표가 괴리는 20%입니다.",
-      "reasonBullets": [
-        "삼성증권가 2026-12-12에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 354,000원 대비 목표가는 424,800원입니다.",
-        "2026-12-12 종가 354,000원 대비 괴리는 20%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-19",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month1": {
-          "asOfDate": "2027-01-11",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-12",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-12-09",
+      "date": "2026-12-18",
       "ticker": "035420",
       "name": "NAVER",
       "market": "korea",
-      "broker": "미래에셋증권",
+      "broker": "하나증권",
       "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 203175,
-      "currentPrice": 150500,
-      "basePrice": 150500,
-      "basePriceDate": "2026-12-09",
+      "opinion": "Buy",
+      "targetPrice": 203445,
+      "currentPrice": 150700,
+      "basePrice": 150700,
+      "basePriceDate": "2026-12-18",
       "upside": 35,
       "sourceUrl": "",
       "reportTitle": "NAVER 실적 개선 기대",
-      "reasonSummary": "NAVER 실적 개선 기대. 미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다. 2026-12-09 종가 대비 목표가 괴리는 35%입니다.",
+      "reasonSummary": "NAVER 실적 개선 기대. 하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다. 2026-12-18 종가 대비 목표가 괴리는 35%입니다.",
       "reasonBullets": [
-        "미래에셋증권가 2026-12-09에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 150,500원 대비 목표가는 203,175원입니다.",
-        "2026-12-09 종가 150,500원 대비 괴리는 35%입니다."
+        "하나증권가 2026-12-18에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 150,700원 대비 목표가는 203,445원입니다.",
+        "2026-12-18 종가 150,700원 대비 괴리는 35%입니다."
       ],
       "performance": {
         "week1": {
-          "asOfDate": "2026-12-16",
+          "asOfDate": "2026-12-25",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month1": {
+          "asOfDate": "2027-01-17",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-18",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "ticker": "005380",
+      "name": "현대차",
+      "market": "korea",
+      "broker": "삼성증권",
+      "analyst": "",
+      "opinion": "Trading Buy",
+      "targetPrice": 334890,
+      "currentPrice": 274500,
+      "basePrice": 274500,
+      "basePriceDate": "2026-12-15",
+      "upside": 22,
+      "sourceUrl": "",
+      "reportTitle": "현대차 실적 개선 기대",
+      "reasonSummary": "현대차 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다. 2026-12-15 종가 대비 목표가 괴리는 22%입니다.",
+      "reasonBullets": [
+        "삼성증권가 2026-12-15에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 274,500원 대비 목표가는 334,890원입니다.",
+        "2026-12-15 종가 274,500원 대비 괴리는 22%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-22",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month1": {
+          "asOfDate": "2027-01-14",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-15",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "ticker": "012330",
+      "name": "현대모비스",
+      "market": "korea",
+      "broker": "NH투자증권",
+      "analyst": "",
+      "opinion": "적극매수",
+      "targetPrice": 498000,
+      "currentPrice": 415000,
+      "basePrice": 415000,
+      "basePriceDate": "2026-12-14",
+      "upside": 20,
+      "sourceUrl": "",
+      "reportTitle": "현대모비스 실적 개선 기대",
+      "reasonSummary": "현대모비스 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-12-14 종가 대비 목표가 괴리는 20%입니다.",
+      "reasonBullets": [
+        "NH투자증권가 2026-12-14에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 415,000원 대비 목표가는 498,000원입니다.",
+        "2026-12-14 종가 415,000원 대비 괴리는 20%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-21",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month1": {
+          "asOfDate": "2027-01-13",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-14",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "003670",
+      "name": "포스코퓨처엠",
+      "market": "korea",
+      "broker": "신한투자증권",
+      "analyst": "",
+      "opinion": "매수",
+      "targetPrice": 228532,
+      "currentPrice": 184300,
+      "basePrice": 184300,
+      "basePriceDate": "2026-12-10",
+      "upside": 24,
+      "sourceUrl": "",
+      "reportTitle": "포스코퓨처엠 실적 개선 기대",
+      "reasonSummary": "포스코퓨처엠 실적 개선 기대. 신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다. 2026-12-10 종가 대비 목표가 괴리는 24%입니다.",
+      "reasonBullets": [
+        "신한투자증권가 2026-12-10에 매수 의견과 목표가를 제시했습니다.",
+        "현재가 184,300원 대비 목표가는 228,532원입니다.",
+        "2026-12-10 종가 184,300원 대비 괴리는 24%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-17",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -321,7 +177,7 @@
           "status": "unavailable"
         },
         "month1": {
-          "asOfDate": "2027-01-08",
+          "asOfDate": "2027-01-09",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -329,7 +185,295 @@
           "status": "pending"
         },
         "month3": {
-          "asOfDate": "2027-03-09",
+          "asOfDate": "2027-03-10",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "055550",
+      "name": "신한지주",
+      "market": "korea",
+      "broker": "한국투자증권",
+      "analyst": "",
+      "opinion": "Trading Buy",
+      "targetPrice": 94734,
+      "currentPrice": 83100,
+      "basePrice": 83100,
+      "basePriceDate": "2026-12-08",
+      "upside": 14,
+      "sourceUrl": "",
+      "reportTitle": "신한지주 실적 개선 기대",
+      "reasonSummary": "신한지주 실적 개선 기대. 한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다. 2026-12-08 종가 대비 목표가 괴리는 14%입니다.",
+      "reasonBullets": [
+        "한국투자증권가 2026-12-08에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 83,100원 대비 목표가는 94,734원입니다.",
+        "2026-12-08 종가 83,100원 대비 괴리는 14%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-15",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2027-01-07",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-08",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "ticker": "032830",
+      "name": "삼성생명",
+      "market": "korea",
+      "broker": "삼성증권",
+      "analyst": "",
+      "opinion": "Trading Buy",
+      "targetPrice": 296800,
+      "currentPrice": 265000,
+      "basePrice": 265000,
+      "basePriceDate": "2026-12-08",
+      "upside": 12,
+      "sourceUrl": "",
+      "reportTitle": "삼성생명 실적 개선 기대",
+      "reasonSummary": "삼성생명 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다. 2026-12-08 종가 대비 목표가 괴리는 12%입니다.",
+      "reasonBullets": [
+        "삼성증권가 2026-12-08에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 265,000원 대비 목표가는 296,800원입니다.",
+        "2026-12-08 종가 265,000원 대비 괴리는 12%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-15",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2027-01-07",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-08",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "ticker": "005490",
+      "name": "POSCO홀딩스",
+      "market": "korea",
+      "broker": "NH투자증권",
+      "analyst": "",
+      "opinion": "Trading Buy",
+      "targetPrice": 316250,
+      "currentPrice": 275000,
+      "basePrice": 275000,
+      "basePriceDate": "2026-12-06",
+      "upside": 15,
+      "sourceUrl": "",
+      "reportTitle": "POSCO홀딩스 실적 개선 기대",
+      "reasonSummary": "POSCO홀딩스 실적 개선 기대. NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다. 2026-12-06 종가 대비 목표가 괴리는 15%입니다.",
+      "reasonBullets": [
+        "NH투자증권가 2026-12-06에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 275,000원 대비 목표가는 316,250원입니다.",
+        "2026-12-06 종가 275,000원 대비 괴리는 15%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-13",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2027-01-05",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-06",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "005930",
+      "name": "삼성전자",
+      "market": "korea",
+      "broker": "키움증권",
+      "analyst": "",
+      "opinion": "적극매수",
+      "targetPrice": 222250,
+      "currentPrice": 177800,
+      "basePrice": 177800,
+      "basePriceDate": "2026-12-04",
+      "upside": 25,
+      "sourceUrl": "",
+      "reportTitle": "삼성전자 실적 개선 기대",
+      "reasonSummary": "삼성전자 실적 개선 기대. 키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 25%입니다.",
+      "reasonBullets": [
+        "키움증권가 2026-12-04에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 177,800원 대비 목표가는 222,250원입니다.",
+        "2026-12-04 종가 177,800원 대비 괴리는 25%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-11",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2027-01-03",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-04",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "035720",
+      "name": "카카오",
+      "market": "korea",
+      "broker": "하나증권",
+      "analyst": "",
+      "opinion": "매수",
+      "targetPrice": 41230,
+      "currentPrice": 29450,
+      "basePrice": 29450,
+      "basePriceDate": "2026-12-04",
+      "upside": 40,
+      "sourceUrl": "",
+      "reportTitle": "카카오 실적 개선 기대",
+      "reasonSummary": "카카오 실적 개선 기대. 하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 40%입니다.",
+      "reasonBullets": [
+        "하나증권가 2026-12-04에 매수 의견과 목표가를 제시했습니다.",
+        "현재가 29,450원 대비 목표가는 41,230원입니다.",
+        "2026-12-04 종가 29,450원 대비 괴리는 40%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-11",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2027-01-03",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-04",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "015760",
+      "name": "한국전력",
+      "market": "korea",
+      "broker": "KB증권",
+      "analyst": "",
+      "opinion": "Buy",
+      "targetPrice": 29249,
+      "currentPrice": 26350,
+      "basePrice": 26350,
+      "basePriceDate": "2026-12-04",
+      "upside": 11,
+      "sourceUrl": "",
+      "reportTitle": "한국전력 실적 개선 기대",
+      "reasonSummary": "한국전력 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 11%입니다.",
+      "reasonBullets": [
+        "KB증권가 2026-12-04에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 26,350원 대비 목표가는 29,249원입니다.",
+        "2026-12-04 종가 26,350원 대비 괴리는 11%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-11",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2027-01-03",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-03-04",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -340,24 +484,24 @@
     },
     {
       "date": "2026-12-03",
-      "ticker": "035720",
-      "name": "카카오",
+      "ticker": "096770",
+      "name": "SK이노베이션",
       "market": "korea",
-      "broker": "삼성증권",
+      "broker": "신한투자증권",
       "analyst": "",
       "opinion": "Buy",
-      "targetPrice": 41090,
-      "currentPrice": 29350,
-      "basePrice": 29350,
+      "targetPrice": 110194,
+      "currentPrice": 92600,
+      "basePrice": 92600,
       "basePriceDate": "2026-12-03",
-      "upside": 40,
+      "upside": 19,
       "sourceUrl": "",
-      "reportTitle": "카카오 실적 개선 기대",
-      "reasonSummary": "카카오 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다. 2026-12-03 종가 대비 목표가 괴리는 40%입니다.",
+      "reportTitle": "SK이노베이션 실적 개선 기대",
+      "reasonSummary": "SK이노베이션 실적 개선 기대. 신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다. 2026-12-03 종가 대비 목표가 괴리는 19%입니다.",
       "reasonBullets": [
-        "삼성증권가 2026-12-03에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 29,350원 대비 목표가는 41,090원입니다.",
-        "2026-12-03 종가 29,350원 대비 괴리는 40%입니다."
+        "신한투자증권가 2026-12-03에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 92,600원 대비 목표가는 110,194원입니다.",
+        "2026-12-03 종가 92,600원 대비 괴리는 19%입니다."
       ],
       "performance": {
         "week1": {
@@ -387,121 +531,25 @@
       }
     },
     {
-      "date": "2026-12-01",
-      "ticker": "000270",
-      "name": "기아",
+      "date": "2026-11-29",
+      "ticker": "028260",
+      "name": "삼성물산",
       "market": "korea",
-      "broker": "삼성증권",
-      "analyst": "",
-      "opinion": "Buy",
-      "targetPrice": 114224,
-      "currentPrice": 96800,
-      "basePrice": 96800,
-      "basePriceDate": "2026-12-01",
-      "upside": 18,
-      "sourceUrl": "",
-      "reportTitle": "기아 실적 개선 기대",
-      "reasonSummary": "기아 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다. 2026-12-01 종가 대비 목표가 괴리는 18%입니다.",
-      "reasonBullets": [
-        "삼성증권가 2026-12-01에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 96,800원 대비 목표가는 114,224원입니다.",
-        "2026-12-01 종가 96,800원 대비 괴리는 18%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-08",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "unavailable"
-        },
-        "month1": {
-          "asOfDate": "2026-12-31",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-03-01",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "ticker": "006400",
-      "name": "삼성SDI",
-      "market": "korea",
-      "broker": "신한투자증권",
+      "broker": "KB증권",
       "analyst": "",
       "opinion": "적극매수",
-      "targetPrice": 604160,
-      "currentPrice": 472000,
-      "basePrice": 472000,
-      "basePriceDate": "2026-11-30",
-      "upside": 28,
-      "sourceUrl": "",
-      "reportTitle": "삼성SDI 실적 개선 기대",
-      "reasonSummary": "삼성SDI 실적 개선 기대. 신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다. 2026-11-30 종가 대비 목표가 괴리는 28%입니다.",
-      "reasonBullets": [
-        "신한투자증권가 2026-11-30에 적극매수 의견과 목표가를 제시했습니다.",
-        "현재가 472,000원 대비 목표가는 604,160원입니다.",
-        "2026-11-30 종가 472,000원 대비 괴리는 28%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-07",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "unavailable"
-        },
-        "month1": {
-          "asOfDate": "2026-12-30",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-02-28",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-11-29",
-      "ticker": "012330",
-      "name": "현대모비스",
-      "market": "korea",
-      "broker": "삼성증권",
-      "analyst": "",
-      "opinion": "매수",
-      "targetPrice": 498600,
-      "currentPrice": 415500,
-      "basePrice": 415500,
+      "targetPrice": 343940,
+      "currentPrice": 296500,
+      "basePrice": 296500,
       "basePriceDate": "2026-11-29",
-      "upside": 20,
+      "upside": 16,
       "sourceUrl": "",
-      "reportTitle": "현대모비스 실적 개선 기대",
-      "reasonSummary": "현대모비스 실적 개선 기대. 삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-11-29 종가 대비 목표가 괴리는 20%입니다.",
+      "reportTitle": "삼성물산 실적 개선 기대",
+      "reasonSummary": "삼성물산 실적 개선 기대. KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다. 2026-11-29 종가 대비 목표가 괴리는 16%입니다.",
       "reasonBullets": [
-        "삼성증권가 2026-11-29에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 415,500원 대비 목표가는 498,600원입니다.",
-        "2026-11-29 종가 415,500원 대비 괴리는 20%입니다."
+        "KB증권가 2026-11-29에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 296,500원 대비 목표가는 343,940원입니다.",
+        "2026-11-29 종가 296,500원 대비 괴리는 16%입니다."
       ],
       "performance": {
         "week1": {
@@ -532,24 +580,72 @@
     },
     {
       "date": "2026-11-28",
-      "ticker": "034730",
-      "name": "SK",
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
       "market": "korea",
-      "broker": "한국투자증권",
+      "broker": "미래에셋증권",
       "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 643500,
-      "currentPrice": 550000,
-      "basePrice": 550000,
+      "opinion": "적극매수",
+      "targetPrice": 421800,
+      "currentPrice": 351500,
+      "basePrice": 351500,
       "basePriceDate": "2026-11-28",
-      "upside": 17,
+      "upside": 20,
       "sourceUrl": "",
-      "reportTitle": "SK 실적 개선 기대",
-      "reasonSummary": "SK 실적 개선 기대. 한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 17%입니다.",
+      "reportTitle": "LG에너지솔루션 실적 개선 기대",
+      "reasonSummary": "LG에너지솔루션 실적 개선 기대. 미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 20%입니다.",
       "reasonBullets": [
-        "한국투자증권가 2026-11-28에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 550,000원 대비 목표가는 643,500원입니다.",
-        "2026-11-28 종가 550,000원 대비 괴리는 17%입니다."
+        "미래에셋증권가 2026-11-28에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 351,500원 대비 목표가는 421,800원입니다.",
+        "2026-11-28 종가 351,500원 대비 괴리는 20%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-05",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2026-12-28",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-02-26",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "ticker": "051910",
+      "name": "LG화학",
+      "market": "korea",
+      "broker": "삼성증권",
+      "analyst": "",
+      "opinion": "적극매수",
+      "targetPrice": 336250,
+      "currentPrice": 269000,
+      "basePrice": 269000,
+      "basePriceDate": "2026-11-28",
+      "upside": 25,
+      "sourceUrl": "",
+      "reportTitle": "LG화학 실적 개선 기대",
+      "reasonSummary": "LG화학 실적 개선 기대. 삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 25%입니다.",
+      "reasonBullets": [
+        "삼성증권가 2026-11-28에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 269,000원 대비 목표가는 336,250원입니다.",
+        "2026-11-28 종가 269,000원 대비 괴리는 25%입니다."
       ],
       "performance": {
         "week1": {
@@ -580,28 +676,76 @@
     },
     {
       "date": "2026-11-26",
-      "ticker": "051910",
-      "name": "LG화학",
+      "ticker": "066570",
+      "name": "LG전자",
+      "market": "korea",
+      "broker": "하나증권",
+      "analyst": "",
+      "opinion": "적극매수",
+      "targetPrice": 199260,
+      "currentPrice": 162000,
+      "basePrice": 162000,
+      "basePriceDate": "2026-11-26",
+      "upside": 23,
+      "sourceUrl": "",
+      "reportTitle": "LG전자 실적 개선 기대",
+      "reasonSummary": "LG전자 실적 개선 기대. 하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 23%입니다.",
+      "reasonBullets": [
+        "하나증권가 2026-11-26에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 162,000원 대비 목표가는 199,260원입니다.",
+        "2026-11-26 종가 162,000원 대비 괴리는 23%입니다."
+      ],
+      "performance": {
+        "week1": {
+          "asOfDate": "2026-12-03",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "unavailable"
+        },
+        "month1": {
+          "asOfDate": "2026-12-26",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        },
+        "month3": {
+          "asOfDate": "2027-02-24",
+          "closePrice": 0,
+          "returnPct": 0,
+          "targetProgressPct": 0,
+          "success": false,
+          "status": "pending"
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "ticker": "003550",
+      "name": "LG",
       "market": "korea",
       "broker": "KB증권",
       "analyst": "",
       "opinion": "Buy",
-      "targetPrice": 337500,
-      "currentPrice": 270000,
-      "basePrice": 270000,
-      "basePriceDate": "2026-11-26",
-      "upside": 25,
+      "targetPrice": 115373,
+      "currentPrice": 102100,
+      "basePrice": 102100,
+      "basePriceDate": "2026-11-25",
+      "upside": 13,
       "sourceUrl": "",
-      "reportTitle": "LG화학 실적 개선 기대",
-      "reasonSummary": "LG화학 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 25%입니다.",
+      "reportTitle": "LG 실적 개선 기대",
+      "reasonSummary": "LG 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다. 2026-11-25 종가 대비 목표가 괴리는 13%입니다.",
       "reasonBullets": [
-        "KB증권가 2026-11-26에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 270,000원 대비 목표가는 337,500원입니다.",
-        "2026-11-26 종가 270,000원 대비 괴리는 25%입니다."
+        "KB증권가 2026-11-25에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 102,100원 대비 목표가는 115,373원입니다.",
+        "2026-11-25 종가 102,100원 대비 괴리는 13%입니다."
       ],
       "performance": {
         "week1": {
-          "asOfDate": "2026-12-03",
+          "asOfDate": "2026-12-02",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -609,7 +753,7 @@
           "status": "unavailable"
         },
         "month1": {
-          "asOfDate": "2026-12-26",
+          "asOfDate": "2026-12-25",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -617,103 +761,7 @@
           "status": "pending"
         },
         "month3": {
-          "asOfDate": "2027-02-24",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "003670",
-      "name": "포스코퓨처엠",
-      "market": "korea",
-      "broker": "KB증권",
-      "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 227416,
-      "currentPrice": 183400,
-      "basePrice": 183400,
-      "basePriceDate": "2026-11-26",
-      "upside": 24,
-      "sourceUrl": "",
-      "reportTitle": "포스코퓨처엠 실적 개선 기대",
-      "reasonSummary": "포스코퓨처엠 실적 개선 기대. KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 24%입니다.",
-      "reasonBullets": [
-        "KB증권가 2026-11-26에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 183,400원 대비 목표가는 227,416원입니다.",
-        "2026-11-26 종가 183,400원 대비 괴리는 24%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-03",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "unavailable"
-        },
-        "month1": {
-          "asOfDate": "2026-12-26",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-02-24",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "015760",
-      "name": "한국전력",
-      "market": "korea",
-      "broker": "NH투자증권",
-      "analyst": "",
-      "opinion": "매수",
-      "targetPrice": 29415,
-      "currentPrice": 26500,
-      "basePrice": 26500,
-      "basePriceDate": "2026-11-26",
-      "upside": 11,
-      "sourceUrl": "",
-      "reportTitle": "한국전력 실적 개선 기대",
-      "reasonSummary": "한국전력 실적 개선 기대. NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 11%입니다.",
-      "reasonBullets": [
-        "NH투자증권가 2026-11-26에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 26,500원 대비 목표가는 29,415원입니다.",
-        "2026-11-26 종가 26,500원 대비 괴리는 11%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-12-03",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "unavailable"
-        },
-        "month1": {
-          "asOfDate": "2026-12-26",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-02-24",
+          "asOfDate": "2027-02-23",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -724,24 +772,24 @@
     },
     {
       "date": "2026-11-24",
-      "ticker": "005380",
-      "name": "현대차",
+      "ticker": "034730",
+      "name": "SK",
       "market": "korea",
-      "broker": "키움증권",
+      "broker": "NH투자증권",
       "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 335500,
-      "currentPrice": 275000,
-      "basePrice": 275000,
+      "opinion": "매수",
+      "targetPrice": 623610,
+      "currentPrice": 533000,
+      "basePrice": 533000,
       "basePriceDate": "2026-11-24",
-      "upside": 22,
+      "upside": 17,
       "sourceUrl": "",
-      "reportTitle": "현대차 실적 개선 기대",
-      "reasonSummary": "현대차 실적 개선 기대. 키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다. 2026-11-24 종가 대비 목표가 괴리는 22%입니다.",
+      "reportTitle": "SK 실적 개선 기대",
+      "reasonSummary": "SK 실적 개선 기대. NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다. 2026-11-24 종가 대비 목표가 괴리는 17%입니다.",
       "reasonBullets": [
-        "키움증권가 2026-11-24에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 275,000원 대비 목표가는 335,500원입니다.",
-        "2026-11-24 종가 275,000원 대비 괴리는 22%입니다."
+        "NH투자증권가 2026-11-24에 매수 의견과 목표가를 제시했습니다.",
+        "현재가 533,000원 대비 목표가는 623,610원입니다.",
+        "2026-11-24 종가 533,000원 대비 괴리는 17%입니다."
       ],
       "performance": {
         "week1": {
@@ -772,24 +820,24 @@
     },
     {
       "date": "2026-11-22",
-      "ticker": "005490",
-      "name": "POSCO홀딩스",
+      "ticker": "006400",
+      "name": "삼성SDI",
       "market": "korea",
-      "broker": "키움증권",
+      "broker": "NH투자증권",
       "analyst": "",
-      "opinion": "Buy",
-      "targetPrice": 315675,
-      "currentPrice": 274500,
-      "basePrice": 274500,
+      "opinion": "Trading Buy",
+      "targetPrice": 602240,
+      "currentPrice": 470500,
+      "basePrice": 470500,
       "basePriceDate": "2026-11-22",
-      "upside": 15,
+      "upside": 28,
       "sourceUrl": "",
-      "reportTitle": "POSCO홀딩스 실적 개선 기대",
-      "reasonSummary": "POSCO홀딩스 실적 개선 기대. 키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다. 2026-11-22 종가 대비 목표가 괴리는 15%입니다.",
+      "reportTitle": "삼성SDI 실적 개선 기대",
+      "reasonSummary": "삼성SDI 실적 개선 기대. NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다. 2026-11-22 종가 대비 목표가 괴리는 28%입니다.",
       "reasonBullets": [
-        "키움증권가 2026-11-22에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 274,500원 대비 목표가는 315,675원입니다.",
-        "2026-11-22 종가 274,500원 대비 괴리는 15%입니다."
+        "NH투자증권가 2026-11-22에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 470,500원 대비 목표가는 602,240원입니다.",
+        "2026-11-22 종가 470,500원 대비 괴리는 28%입니다."
       ],
       "performance": {
         "week1": {
@@ -820,24 +868,24 @@
     },
     {
       "date": "2026-11-21",
-      "ticker": "066570",
-      "name": "LG전자",
+      "ticker": "000660",
+      "name": "SK하이닉스",
       "market": "korea",
-      "broker": "신한투자증권",
+      "broker": "KB증권",
       "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 199383,
-      "currentPrice": 162100,
-      "basePrice": 162100,
+      "opinion": "적극매수",
+      "targetPrice": 1591200,
+      "currentPrice": 1224000,
+      "basePrice": 1224000,
       "basePriceDate": "2026-11-21",
-      "upside": 23,
+      "upside": 30,
       "sourceUrl": "",
-      "reportTitle": "LG전자 실적 개선 기대",
-      "reasonSummary": "LG전자 실적 개선 기대. 신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다. 2026-11-21 종가 대비 목표가 괴리는 23%입니다.",
+      "reportTitle": "SK하이닉스 실적 개선 기대",
+      "reasonSummary": "SK하이닉스 실적 개선 기대. KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다. 2026-11-21 종가 대비 목표가 괴리는 30%입니다.",
       "reasonBullets": [
-        "신한투자증권가 2026-11-21에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 162,100원 대비 목표가는 199,383원입니다.",
-        "2026-11-21 종가 162,100원 대비 괴리는 23%입니다."
+        "KB증권가 2026-11-21에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 1,224,000원 대비 목표가는 1,591,200원입니다.",
+        "2026-11-21 종가 1,224,000원 대비 괴리는 30%입니다."
       ],
       "performance": {
         "week1": {
@@ -867,29 +915,29 @@
       }
     },
     {
-      "date": "2026-11-19",
-      "ticker": "055550",
-      "name": "신한지주",
+      "date": "2026-11-20",
+      "ticker": "000270",
+      "name": "기아",
       "market": "korea",
-      "broker": "신한투자증권",
+      "broker": "한국투자증권",
       "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 94392,
-      "currentPrice": 82800,
-      "basePrice": 82800,
-      "basePriceDate": "2026-11-19",
-      "upside": 14,
+      "opinion": "적극매수",
+      "targetPrice": 113988,
+      "currentPrice": 96600,
+      "basePrice": 96600,
+      "basePriceDate": "2026-11-20",
+      "upside": 18,
       "sourceUrl": "",
-      "reportTitle": "신한지주 실적 개선 기대",
-      "reasonSummary": "신한지주 실적 개선 기대. 신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다. 2026-11-19 종가 대비 목표가 괴리는 14%입니다.",
+      "reportTitle": "기아 실적 개선 기대",
+      "reasonSummary": "기아 실적 개선 기대. 한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다. 2026-11-20 종가 대비 목표가 괴리는 18%입니다.",
       "reasonBullets": [
-        "신한투자증권가 2026-11-19에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 82,800원 대비 목표가는 94,392원입니다.",
-        "2026-11-19 종가 82,800원 대비 괴리는 14%입니다."
+        "한국투자증권가 2026-11-20에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 96,600원 대비 목표가는 113,988원입니다.",
+        "2026-11-20 종가 96,600원 대비 괴리는 18%입니다."
       ],
       "performance": {
         "week1": {
-          "asOfDate": "2026-11-26",
+          "asOfDate": "2026-11-27",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -897,7 +945,7 @@
           "status": "unavailable"
         },
         "month1": {
-          "asOfDate": "2026-12-19",
+          "asOfDate": "2026-12-20",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -905,55 +953,7 @@
           "status": "pending"
         },
         "month3": {
-          "asOfDate": "2027-02-17",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        }
-      }
-    },
-    {
-      "date": "2026-11-19",
-      "ticker": "028260",
-      "name": "삼성물산",
-      "market": "korea",
-      "broker": "삼성증권",
-      "analyst": "",
-      "opinion": "Trading Buy",
-      "targetPrice": 343360,
-      "currentPrice": 296000,
-      "basePrice": 296000,
-      "basePriceDate": "2026-11-19",
-      "upside": 16,
-      "sourceUrl": "",
-      "reportTitle": "삼성물산 실적 개선 기대",
-      "reasonSummary": "삼성물산 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다. 2026-11-19 종가 대비 목표가 괴리는 16%입니다.",
-      "reasonBullets": [
-        "삼성증권가 2026-11-19에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 296,000원 대비 목표가는 343,360원입니다.",
-        "2026-11-19 종가 296,000원 대비 괴리는 16%입니다."
-      ],
-      "performance": {
-        "week1": {
-          "asOfDate": "2026-11-26",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "unavailable"
-        },
-        "month1": {
-          "asOfDate": "2026-12-19",
-          "closePrice": 0,
-          "returnPct": 0,
-          "targetProgressPct": 0,
-          "success": false,
-          "status": "pending"
-        },
-        "month3": {
-          "asOfDate": "2027-02-17",
+          "asOfDate": "2027-02-18",
           "closePrice": 0,
           "returnPct": 0,
           "targetProgressPct": 0,
@@ -964,90 +964,600 @@
     }
   ],
   "stockInsights": {
+    "korea:035420": {
+      "ticker": "035420",
+      "name": "NAVER",
+      "market": "korea",
+      "latestReportDate": "2026-12-18",
+      "latestBroker": "하나증권",
+      "latestOpinion": "Buy",
+      "latestTargetPrice": 203445,
+      "latestCurrentPrice": 150700,
+      "latestBasePrice": 150700,
+      "avgUpside": 35,
+      "reportCount": 1,
+      "reasonSummary": "NAVER 실적 개선 기대. 하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다. 2026-12-18 종가 대비 목표가 괴리는 35%입니다.",
+      "reasonBullets": [
+        "하나증권가 2026-12-18에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 150,700원 대비 목표가는 203,445원입니다.",
+        "2026-12-18 종가 150,700원 대비 괴리는 35%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "NAVER 실적 개선 기대",
+        "bullets": [
+          "NAVER 실적 개선 기대",
+          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
+          "하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
+          "하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다.",
+          "2026-12-18 종가 대비 목표가 괴리는 35%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 150,700원 대비 목표가 203,445원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
+          "하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다.",
+          "2026-12-18 종가 대비 목표가 괴리는 35%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
+        "bullets": [
+          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
+          "하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다.",
+          "2026-12-18 종가 대비 목표가 괴리는 35%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-18",
+          "ticker": "035420",
+          "name": "NAVER",
+          "market": "korea",
+          "broker": "하나증권",
+          "analyst": "",
+          "opinion": "Buy",
+          "targetPrice": 203445,
+          "currentPrice": 150700,
+          "basePrice": 150700,
+          "basePriceDate": "2026-12-18",
+          "upside": 35,
+          "sourceUrl": "",
+          "reportTitle": "NAVER 실적 개선 기대",
+          "reasonSummary": "NAVER 실적 개선 기대. 하나증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다. 2026-12-18 종가 대비 목표가 괴리는 35%입니다.",
+          "reasonBullets": [
+            "하나증권가 2026-12-18에 Buy 의견과 목표가를 제시했습니다.",
+            "현재가 150,700원 대비 목표가는 203,445원입니다.",
+            "2026-12-18 종가 150,700원 대비 괴리는 35%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-25",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month1": {
+              "asOfDate": "2027-01-17",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-18",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:005380": {
+      "ticker": "005380",
+      "name": "현대차",
+      "market": "korea",
+      "latestReportDate": "2026-12-15",
+      "latestBroker": "삼성증권",
+      "latestOpinion": "Trading Buy",
+      "latestTargetPrice": 334890,
+      "latestCurrentPrice": 274500,
+      "latestBasePrice": 274500,
+      "avgUpside": 22,
+      "reportCount": 1,
+      "reasonSummary": "현대차 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다. 2026-12-15 종가 대비 목표가 괴리는 22%입니다.",
+      "reasonBullets": [
+        "삼성증권가 2026-12-15에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 274,500원 대비 목표가는 334,890원입니다.",
+        "2026-12-15 종가 274,500원 대비 괴리는 22%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "현대차 실적 개선 기대",
+        "bullets": [
+          "현대차 실적 개선 기대",
+          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다.",
+          "2026-12-15 종가 대비 목표가 괴리는 22%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 274,500원 대비 목표가 334,890원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다.",
+          "2026-12-15 종가 대비 목표가 괴리는 22%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "현대차 실적 개선 기대  현대차 실적 개선 기대.",
+        "bullets": [
+          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다.",
+          "2026-12-15 종가 대비 목표가 괴리는 22%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-15",
+          "ticker": "005380",
+          "name": "현대차",
+          "market": "korea",
+          "broker": "삼성증권",
+          "analyst": "",
+          "opinion": "Trading Buy",
+          "targetPrice": 334890,
+          "currentPrice": 274500,
+          "basePrice": 274500,
+          "basePriceDate": "2026-12-15",
+          "upside": 22,
+          "sourceUrl": "",
+          "reportTitle": "현대차 실적 개선 기대",
+          "reasonSummary": "현대차 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다. 2026-12-15 종가 대비 목표가 괴리는 22%입니다.",
+          "reasonBullets": [
+            "삼성증권가 2026-12-15에 Trading Buy 의견과 목표가를 제시했습니다.",
+            "현재가 274,500원 대비 목표가는 334,890원입니다.",
+            "2026-12-15 종가 274,500원 대비 괴리는 22%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-22",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month1": {
+              "asOfDate": "2027-01-14",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-15",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:012330": {
+      "ticker": "012330",
+      "name": "현대모비스",
+      "market": "korea",
+      "latestReportDate": "2026-12-14",
+      "latestBroker": "NH투자증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 498000,
+      "latestCurrentPrice": 415000,
+      "latestBasePrice": 415000,
+      "avgUpside": 20,
+      "reportCount": 1,
+      "reasonSummary": "현대모비스 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-12-14 종가 대비 목표가 괴리는 20%입니다.",
+      "reasonBullets": [
+        "NH투자증권가 2026-12-14에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 415,000원 대비 목표가는 498,000원입니다.",
+        "2026-12-14 종가 415,000원 대비 괴리는 20%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "현대모비스 실적 개선 기대",
+        "bullets": [
+          "현대모비스 실적 개선 기대",
+          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
+          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
+          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
+          "2026-12-14 종가 대비 목표가 괴리는 20%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 415,000원 대비 목표가 498,000원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
+          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
+          "2026-12-14 종가 대비 목표가 괴리는 20%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
+        "bullets": [
+          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
+          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
+          "2026-12-14 종가 대비 목표가 괴리는 20%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-14",
+          "ticker": "012330",
+          "name": "현대모비스",
+          "market": "korea",
+          "broker": "NH투자증권",
+          "analyst": "",
+          "opinion": "적극매수",
+          "targetPrice": 498000,
+          "currentPrice": 415000,
+          "basePrice": 415000,
+          "basePriceDate": "2026-12-14",
+          "upside": 20,
+          "sourceUrl": "",
+          "reportTitle": "현대모비스 실적 개선 기대",
+          "reasonSummary": "현대모비스 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-12-14 종가 대비 목표가 괴리는 20%입니다.",
+          "reasonBullets": [
+            "NH투자증권가 2026-12-14에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 415,000원 대비 목표가는 498,000원입니다.",
+            "2026-12-14 종가 415,000원 대비 괴리는 20%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-21",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month1": {
+              "asOfDate": "2027-01-13",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-14",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:003670": {
+      "ticker": "003670",
+      "name": "포스코퓨처엠",
+      "market": "korea",
+      "latestReportDate": "2026-12-10",
+      "latestBroker": "신한투자증권",
+      "latestOpinion": "매수",
+      "latestTargetPrice": 228532,
+      "latestCurrentPrice": 184300,
+      "latestBasePrice": 184300,
+      "avgUpside": 24,
+      "reportCount": 1,
+      "reasonSummary": "포스코퓨처엠 실적 개선 기대. 신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다. 2026-12-10 종가 대비 목표가 괴리는 24%입니다.",
+      "reasonBullets": [
+        "신한투자증권가 2026-12-10에 매수 의견과 목표가를 제시했습니다.",
+        "현재가 184,300원 대비 목표가는 228,532원입니다.",
+        "2026-12-10 종가 184,300원 대비 괴리는 24%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "포스코퓨처엠 실적 개선 기대",
+        "bullets": [
+          "포스코퓨처엠 실적 개선 기대",
+          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
+          "신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
+          "신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다.",
+          "2026-12-10 종가 대비 목표가 괴리는 24%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 184,300원 대비 목표가 228,532원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
+          "신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다.",
+          "2026-12-10 종가 대비 목표가 괴리는 24%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
+        "bullets": [
+          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
+          "신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다.",
+          "2026-12-10 종가 대비 목표가 괴리는 24%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-10",
+          "ticker": "003670",
+          "name": "포스코퓨처엠",
+          "market": "korea",
+          "broker": "신한투자증권",
+          "analyst": "",
+          "opinion": "매수",
+          "targetPrice": 228532,
+          "currentPrice": 184300,
+          "basePrice": 184300,
+          "basePriceDate": "2026-12-10",
+          "upside": 24,
+          "sourceUrl": "",
+          "reportTitle": "포스코퓨처엠 실적 개선 기대",
+          "reasonSummary": "포스코퓨처엠 실적 개선 기대. 신한투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다. 2026-12-10 종가 대비 목표가 괴리는 24%입니다.",
+          "reasonBullets": [
+            "신한투자증권가 2026-12-10에 매수 의견과 목표가를 제시했습니다.",
+            "현재가 184,300원 대비 목표가는 228,532원입니다.",
+            "2026-12-10 종가 184,300원 대비 괴리는 24%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-17",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "unavailable"
+            },
+            "month1": {
+              "asOfDate": "2027-01-09",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-10",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:055550": {
+      "ticker": "055550",
+      "name": "신한지주",
+      "market": "korea",
+      "latestReportDate": "2026-12-08",
+      "latestBroker": "한국투자증권",
+      "latestOpinion": "Trading Buy",
+      "latestTargetPrice": 94734,
+      "latestCurrentPrice": 83100,
+      "latestBasePrice": 83100,
+      "avgUpside": 14,
+      "reportCount": 1,
+      "reasonSummary": "신한지주 실적 개선 기대. 한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다. 2026-12-08 종가 대비 목표가 괴리는 14%입니다.",
+      "reasonBullets": [
+        "한국투자증권가 2026-12-08에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 83,100원 대비 목표가는 94,734원입니다.",
+        "2026-12-08 종가 83,100원 대비 괴리는 14%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "신한지주 실적 개선 기대",
+        "bullets": [
+          "신한지주 실적 개선 기대",
+          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
+          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
+          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다.",
+          "2026-12-08 종가 대비 목표가 괴리는 14%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 83,100원 대비 목표가 94,734원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
+          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다.",
+          "2026-12-08 종가 대비 목표가 괴리는 14%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
+        "bullets": [
+          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
+          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다.",
+          "2026-12-08 종가 대비 목표가 괴리는 14%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-08",
+          "ticker": "055550",
+          "name": "신한지주",
+          "market": "korea",
+          "broker": "한국투자증권",
+          "analyst": "",
+          "opinion": "Trading Buy",
+          "targetPrice": 94734,
+          "currentPrice": 83100,
+          "basePrice": 83100,
+          "basePriceDate": "2026-12-08",
+          "upside": 14,
+          "sourceUrl": "",
+          "reportTitle": "신한지주 실적 개선 기대",
+          "reasonSummary": "신한지주 실적 개선 기대. 한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다. 2026-12-08 종가 대비 목표가 괴리는 14%입니다.",
+          "reasonBullets": [
+            "한국투자증권가 2026-12-08에 Trading Buy 의견과 목표가를 제시했습니다.",
+            "현재가 83,100원 대비 목표가는 94,734원입니다.",
+            "2026-12-08 종가 83,100원 대비 괴리는 14%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-15",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "unavailable"
+            },
+            "month1": {
+              "asOfDate": "2027-01-07",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-08",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
     "korea:032830": {
       "ticker": "032830",
       "name": "삼성생명",
       "market": "korea",
-      "latestReportDate": "2026-12-17",
-      "latestBroker": "한국투자증권",
-      "latestOpinion": "매수",
-      "latestTargetPrice": 294560,
-      "latestCurrentPrice": 263000,
-      "latestBasePrice": 263000,
+      "latestReportDate": "2026-12-08",
+      "latestBroker": "삼성증권",
+      "latestOpinion": "Trading Buy",
+      "latestTargetPrice": 296800,
+      "latestCurrentPrice": 265000,
+      "latestBasePrice": 265000,
       "avgUpside": 12,
       "reportCount": 1,
-      "reasonSummary": "삼성생명 실적 개선 기대. 한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다. 2026-12-17 종가 대비 목표가 괴리는 12%입니다.",
+      "reasonSummary": "삼성생명 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다. 2026-12-08 종가 대비 목표가 괴리는 12%입니다.",
       "reasonBullets": [
-        "한국투자증권가 2026-12-17에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 263,000원 대비 목표가는 294,560원입니다.",
-        "2026-12-17 종가 263,000원 대비 괴리는 12%입니다."
+        "삼성증권가 2026-12-08에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 265,000원 대비 목표가는 296,800원입니다.",
+        "2026-12-08 종가 265,000원 대비 괴리는 12%입니다."
       ],
       "investmentLogic": {
         "summary": "삼성생명 실적 개선 기대",
         "bullets": [
           "삼성생명 실적 개선 기대",
           "삼성생명 실적 개선 기대  삼성생명 실적 개선 기대.",
-          "한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다."
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
           "삼성생명 실적 개선 기대  삼성생명 실적 개선 기대.",
-          "한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다.",
-          "2026-12-17 종가 대비 목표가 괴리는 12%입니다."
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다.",
+          "2026-12-08 종가 대비 목표가 괴리는 12%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 263,000원 대비 목표가 294,560원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 265,000원 대비 목표가 296,800원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
           "삼성생명 실적 개선 기대  삼성생명 실적 개선 기대.",
-          "한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다.",
-          "2026-12-17 종가 대비 목표가 괴리는 12%입니다."
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다.",
+          "2026-12-08 종가 대비 목표가 괴리는 12%입니다."
         ]
       },
       "sectorCycle": {
         "summary": "삼성생명 실적 개선 기대  삼성생명 실적 개선 기대.",
         "bullets": [
           "삼성생명 실적 개선 기대  삼성생명 실적 개선 기대.",
-          "한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다.",
-          "2026-12-17 종가 대비 목표가 괴리는 12%입니다."
+          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다.",
+          "2026-12-08 종가 대비 목표가 괴리는 12%입니다."
         ]
       },
       "relatedReports": [
         {
-          "date": "2026-12-17",
+          "date": "2026-12-08",
           "ticker": "032830",
           "name": "삼성생명",
           "market": "korea",
-          "broker": "한국투자증권",
+          "broker": "삼성증권",
           "analyst": "",
-          "opinion": "매수",
-          "targetPrice": 294560,
-          "currentPrice": 263000,
-          "basePrice": 263000,
-          "basePriceDate": "2026-12-17",
+          "opinion": "Trading Buy",
+          "targetPrice": 296800,
+          "currentPrice": 265000,
+          "basePrice": 265000,
+          "basePriceDate": "2026-12-08",
           "upside": 12,
           "sourceUrl": "",
           "reportTitle": "삼성생명 실적 개선 기대",
-          "reasonSummary": "삼성생명 실적 개선 기대. 한국투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다. 2026-12-17 종가 대비 목표가 괴리는 12%입니다.",
+          "reasonSummary": "삼성생명 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 12.0%입니다. 2026-12-08 종가 대비 목표가 괴리는 12%입니다.",
           "reasonBullets": [
-            "한국투자증권가 2026-12-17에 매수 의견과 목표가를 제시했습니다.",
-            "현재가 263,000원 대비 목표가는 294,560원입니다.",
-            "2026-12-17 종가 263,000원 대비 괴리는 12%입니다."
+            "삼성증권가 2026-12-08에 Trading Buy 의견과 목표가를 제시했습니다.",
+            "현재가 265,000원 대비 목표가는 296,800원입니다.",
+            "2026-12-08 종가 265,000원 대비 괴리는 12%입니다."
           ],
           "performance": {
             "week1": {
-              "asOfDate": "2026-12-24",
+              "asOfDate": "2026-12-15",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
               "success": false,
-              "status": "pending"
+              "status": "unavailable"
             },
             "month1": {
-              "asOfDate": "2027-01-16",
+              "asOfDate": "2027-01-07",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1055,7 +1565,7 @@
               "status": "pending"
             },
             "month3": {
-              "asOfDate": "2027-03-17",
+              "asOfDate": "2027-03-08",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1066,90 +1576,90 @@
         }
       ]
     },
-    "korea:003550": {
-      "ticker": "003550",
-      "name": "LG",
+    "korea:005490": {
+      "ticker": "005490",
+      "name": "POSCO홀딩스",
       "market": "korea",
-      "latestReportDate": "2026-12-17",
+      "latestReportDate": "2026-12-06",
       "latestBroker": "NH투자증권",
-      "latestOpinion": "적극매수",
-      "latestTargetPrice": 114921,
-      "latestCurrentPrice": 101700,
-      "latestBasePrice": 101700,
-      "avgUpside": 13,
+      "latestOpinion": "Trading Buy",
+      "latestTargetPrice": 316250,
+      "latestCurrentPrice": 275000,
+      "latestBasePrice": 275000,
+      "avgUpside": 15,
       "reportCount": 1,
-      "reasonSummary": "LG 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다. 2026-12-17 종가 대비 목표가 괴리는 13%입니다.",
+      "reasonSummary": "POSCO홀딩스 실적 개선 기대. NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다. 2026-12-06 종가 대비 목표가 괴리는 15%입니다.",
       "reasonBullets": [
-        "NH투자증권가 2026-12-17에 적극매수 의견과 목표가를 제시했습니다.",
-        "현재가 101,700원 대비 목표가는 114,921원입니다.",
-        "2026-12-17 종가 101,700원 대비 괴리는 13%입니다."
+        "NH투자증권가 2026-12-06에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 275,000원 대비 목표가는 316,250원입니다.",
+        "2026-12-06 종가 275,000원 대비 괴리는 15%입니다."
       ],
       "investmentLogic": {
-        "summary": "LG 실적 개선 기대",
+        "summary": "POSCO홀딩스 실적 개선 기대",
         "bullets": [
-          "LG 실적 개선 기대",
-          "LG 실적 개선 기대  LG 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다."
+          "POSCO홀딩스 실적 개선 기대",
+          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "LG 실적 개선 기대  LG 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다.",
-          "2026-12-17 종가 대비 목표가 괴리는 13%입니다."
+          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다.",
+          "2026-12-06 종가 대비 목표가 괴리는 15%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 101,700원 대비 목표가 114,921원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 275,000원 대비 목표가 316,250원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "LG 실적 개선 기대  LG 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다.",
-          "2026-12-17 종가 대비 목표가 괴리는 13%입니다."
+          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다.",
+          "2026-12-06 종가 대비 목표가 괴리는 15%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "LG 실적 개선 기대  LG 실적 개선 기대.",
+        "summary": "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
         "bullets": [
-          "LG 실적 개선 기대  LG 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다.",
-          "2026-12-17 종가 대비 목표가 괴리는 13%입니다."
+          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다.",
+          "2026-12-06 종가 대비 목표가 괴리는 15%입니다."
         ]
       },
       "relatedReports": [
         {
-          "date": "2026-12-17",
-          "ticker": "003550",
-          "name": "LG",
+          "date": "2026-12-06",
+          "ticker": "005490",
+          "name": "POSCO홀딩스",
           "market": "korea",
           "broker": "NH투자증권",
           "analyst": "",
-          "opinion": "적극매수",
-          "targetPrice": 114921,
-          "currentPrice": 101700,
-          "basePrice": 101700,
-          "basePriceDate": "2026-12-17",
-          "upside": 13,
+          "opinion": "Trading Buy",
+          "targetPrice": 316250,
+          "currentPrice": 275000,
+          "basePrice": 275000,
+          "basePriceDate": "2026-12-06",
+          "upside": 15,
           "sourceUrl": "",
-          "reportTitle": "LG 실적 개선 기대",
-          "reasonSummary": "LG 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다. 2026-12-17 종가 대비 목표가 괴리는 13%입니다.",
+          "reportTitle": "POSCO홀딩스 실적 개선 기대",
+          "reasonSummary": "POSCO홀딩스 실적 개선 기대. NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다. 2026-12-06 종가 대비 목표가 괴리는 15%입니다.",
           "reasonBullets": [
-            "NH투자증권가 2026-12-17에 적극매수 의견과 목표가를 제시했습니다.",
-            "현재가 101,700원 대비 목표가는 114,921원입니다.",
-            "2026-12-17 종가 101,700원 대비 괴리는 13%입니다."
+            "NH투자증권가 2026-12-06에 Trading Buy 의견과 목표가를 제시했습니다.",
+            "현재가 275,000원 대비 목표가는 316,250원입니다.",
+            "2026-12-06 종가 275,000원 대비 괴리는 15%입니다."
           ],
           "performance": {
             "week1": {
-              "asOfDate": "2026-12-24",
+              "asOfDate": "2026-12-13",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
               "success": false,
-              "status": "pending"
+              "status": "unavailable"
             },
             "month1": {
-              "asOfDate": "2027-01-16",
+              "asOfDate": "2027-01-05",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1157,211 +1667,7 @@
               "status": "pending"
             },
             "month3": {
-              "asOfDate": "2027-03-17",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:000660": {
-      "ticker": "000660",
-      "name": "SK하이닉스",
-      "market": "korea",
-      "latestReportDate": "2026-12-16",
-      "latestBroker": "한국투자증권",
-      "latestOpinion": "Buy",
-      "latestTargetPrice": 1596400,
-      "latestCurrentPrice": 1228000,
-      "latestBasePrice": 1228000,
-      "avgUpside": 30,
-      "reportCount": 1,
-      "reasonSummary": "SK하이닉스 실적 개선 기대. 한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다. 2026-12-16 종가 대비 목표가 괴리는 30%입니다.",
-      "reasonBullets": [
-        "한국투자증권가 2026-12-16에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 1,228,000원 대비 목표가는 1,596,400원입니다.",
-        "2026-12-16 종가 1,228,000원 대비 괴리는 30%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "SK하이닉스 실적 개선 기대",
-        "bullets": [
-          "SK하이닉스 실적 개선 기대",
-          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
-          "한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
-          "한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다.",
-          "2026-12-16 종가 대비 목표가 괴리는 30%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 1,228,000원 대비 목표가 1,596,400원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
-          "한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다.",
-          "2026-12-16 종가 대비 목표가 괴리는 30%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
-        "bullets": [
-          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
-          "한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다.",
-          "2026-12-16 종가 대비 목표가 괴리는 30%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-12-16",
-          "ticker": "000660",
-          "name": "SK하이닉스",
-          "market": "korea",
-          "broker": "한국투자증권",
-          "analyst": "",
-          "opinion": "Buy",
-          "targetPrice": 1596400,
-          "currentPrice": 1228000,
-          "basePrice": 1228000,
-          "basePriceDate": "2026-12-16",
-          "upside": 30,
-          "sourceUrl": "",
-          "reportTitle": "SK하이닉스 실적 개선 기대",
-          "reasonSummary": "SK하이닉스 실적 개선 기대. 한국투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다. 2026-12-16 종가 대비 목표가 괴리는 30%입니다.",
-          "reasonBullets": [
-            "한국투자증권가 2026-12-16에 Buy 의견과 목표가를 제시했습니다.",
-            "현재가 1,228,000원 대비 목표가는 1,596,400원입니다.",
-            "2026-12-16 종가 1,228,000원 대비 괴리는 30%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-23",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month1": {
-              "asOfDate": "2027-01-15",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-03-16",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:096770": {
-      "ticker": "096770",
-      "name": "SK이노베이션",
-      "market": "korea",
-      "latestReportDate": "2026-12-16",
-      "latestBroker": "미래에셋증권",
-      "latestOpinion": "매수",
-      "latestTargetPrice": 110432,
-      "latestCurrentPrice": 92800,
-      "latestBasePrice": 92800,
-      "avgUpside": 19,
-      "reportCount": 1,
-      "reasonSummary": "SK이노베이션 실적 개선 기대. 미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다. 2026-12-16 종가 대비 목표가 괴리는 19%입니다.",
-      "reasonBullets": [
-        "미래에셋증권가 2026-12-16에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 92,800원 대비 목표가는 110,432원입니다.",
-        "2026-12-16 종가 92,800원 대비 괴리는 19%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "SK이노베이션 실적 개선 기대",
-        "bullets": [
-          "SK이노베이션 실적 개선 기대",
-          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
-          "미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
-          "미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다.",
-          "2026-12-16 종가 대비 목표가 괴리는 19%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 92,800원 대비 목표가 110,432원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
-          "미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다.",
-          "2026-12-16 종가 대비 목표가 괴리는 19%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
-        "bullets": [
-          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
-          "미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다.",
-          "2026-12-16 종가 대비 목표가 괴리는 19%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-12-16",
-          "ticker": "096770",
-          "name": "SK이노베이션",
-          "market": "korea",
-          "broker": "미래에셋증권",
-          "analyst": "",
-          "opinion": "매수",
-          "targetPrice": 110432,
-          "currentPrice": 92800,
-          "basePrice": 92800,
-          "basePriceDate": "2026-12-16",
-          "upside": 19,
-          "sourceUrl": "",
-          "reportTitle": "SK이노베이션 실적 개선 기대",
-          "reasonSummary": "SK이노베이션 실적 개선 기대. 미래에셋증권가 매수 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다. 2026-12-16 종가 대비 목표가 괴리는 19%입니다.",
-          "reasonBullets": [
-            "미래에셋증권가 2026-12-16에 매수 의견과 목표가를 제시했습니다.",
-            "현재가 92,800원 대비 목표가는 110,432원입니다.",
-            "2026-12-16 종가 92,800원 대비 괴리는 19%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-23",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month1": {
-              "asOfDate": "2027-01-15",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-03-16",
+              "asOfDate": "2027-03-06",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1376,282 +1682,78 @@
       "ticker": "005930",
       "name": "삼성전자",
       "market": "korea",
-      "latestReportDate": "2026-12-13",
-      "latestBroker": "NH투자증권",
+      "latestReportDate": "2026-12-04",
+      "latestBroker": "키움증권",
       "latestOpinion": "적극매수",
-      "latestTargetPrice": 223250,
-      "latestCurrentPrice": 178600,
-      "latestBasePrice": 178600,
+      "latestTargetPrice": 222250,
+      "latestCurrentPrice": 177800,
+      "latestBasePrice": 177800,
       "avgUpside": 25,
       "reportCount": 1,
-      "reasonSummary": "삼성전자 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-12-13 종가 대비 목표가 괴리는 25%입니다.",
+      "reasonSummary": "삼성전자 실적 개선 기대. 키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 25%입니다.",
       "reasonBullets": [
-        "NH투자증권가 2026-12-13에 적극매수 의견과 목표가를 제시했습니다.",
-        "현재가 178,600원 대비 목표가는 223,250원입니다.",
-        "2026-12-13 종가 178,600원 대비 괴리는 25%입니다."
+        "키움증권가 2026-12-04에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 177,800원 대비 목표가는 222,250원입니다.",
+        "2026-12-04 종가 177,800원 대비 괴리는 25%입니다."
       ],
       "investmentLogic": {
         "summary": "삼성전자 실적 개선 기대",
         "bullets": [
           "삼성전자 실적 개선 기대",
           "삼성전자 실적 개선 기대  삼성전자 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다."
+          "키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
           "삼성전자 실적 개선 기대  삼성전자 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
-          "2026-12-13 종가 대비 목표가 괴리는 25%입니다."
+          "키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 25%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 178,600원 대비 목표가 223,250원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 177,800원 대비 목표가 222,250원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
           "삼성전자 실적 개선 기대  삼성전자 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
-          "2026-12-13 종가 대비 목표가 괴리는 25%입니다."
+          "키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 25%입니다."
         ]
       },
       "sectorCycle": {
         "summary": "삼성전자 실적 개선 기대  삼성전자 실적 개선 기대.",
         "bullets": [
           "삼성전자 실적 개선 기대  삼성전자 실적 개선 기대.",
-          "NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
-          "2026-12-13 종가 대비 목표가 괴리는 25%입니다."
+          "키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 25%입니다."
         ]
       },
       "relatedReports": [
         {
-          "date": "2026-12-13",
+          "date": "2026-12-04",
           "ticker": "005930",
           "name": "삼성전자",
           "market": "korea",
-          "broker": "NH투자증권",
+          "broker": "키움증권",
           "analyst": "",
           "opinion": "적극매수",
-          "targetPrice": 223250,
-          "currentPrice": 178600,
-          "basePrice": 178600,
-          "basePriceDate": "2026-12-13",
+          "targetPrice": 222250,
+          "currentPrice": 177800,
+          "basePrice": 177800,
+          "basePriceDate": "2026-12-04",
           "upside": 25,
           "sourceUrl": "",
           "reportTitle": "삼성전자 실적 개선 기대",
-          "reasonSummary": "삼성전자 실적 개선 기대. NH투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-12-13 종가 대비 목표가 괴리는 25%입니다.",
+          "reasonSummary": "삼성전자 실적 개선 기대. 키움증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 25%입니다.",
           "reasonBullets": [
-            "NH투자증권가 2026-12-13에 적극매수 의견과 목표가를 제시했습니다.",
-            "현재가 178,600원 대비 목표가는 223,250원입니다.",
-            "2026-12-13 종가 178,600원 대비 괴리는 25%입니다."
+            "키움증권가 2026-12-04에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 177,800원 대비 목표가는 222,250원입니다.",
+            "2026-12-04 종가 177,800원 대비 괴리는 25%입니다."
           ],
           "performance": {
             "week1": {
-              "asOfDate": "2026-12-20",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month1": {
-              "asOfDate": "2027-01-12",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-03-13",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:373220": {
-      "ticker": "373220",
-      "name": "LG에너지솔루션",
-      "market": "korea",
-      "latestReportDate": "2026-12-12",
-      "latestBroker": "삼성증권",
-      "latestOpinion": "Buy",
-      "latestTargetPrice": 424800,
-      "latestCurrentPrice": 354000,
-      "latestBasePrice": 354000,
-      "avgUpside": 20,
-      "reportCount": 1,
-      "reasonSummary": "LG에너지솔루션 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-12-12 종가 대비 목표가 괴리는 20%입니다.",
-      "reasonBullets": [
-        "삼성증권가 2026-12-12에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 354,000원 대비 목표가는 424,800원입니다.",
-        "2026-12-12 종가 354,000원 대비 괴리는 20%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "LG에너지솔루션 실적 개선 기대",
-        "bullets": [
-          "LG에너지솔루션 실적 개선 기대",
-          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
-          "2026-12-12 종가 대비 목표가 괴리는 20%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 354,000원 대비 목표가 424,800원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
-          "2026-12-12 종가 대비 목표가 괴리는 20%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
-        "bullets": [
-          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
-          "2026-12-12 종가 대비 목표가 괴리는 20%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-12-12",
-          "ticker": "373220",
-          "name": "LG에너지솔루션",
-          "market": "korea",
-          "broker": "삼성증권",
-          "analyst": "",
-          "opinion": "Buy",
-          "targetPrice": 424800,
-          "currentPrice": 354000,
-          "basePrice": 354000,
-          "basePriceDate": "2026-12-12",
-          "upside": 20,
-          "sourceUrl": "",
-          "reportTitle": "LG에너지솔루션 실적 개선 기대",
-          "reasonSummary": "LG에너지솔루션 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-12-12 종가 대비 목표가 괴리는 20%입니다.",
-          "reasonBullets": [
-            "삼성증권가 2026-12-12에 Buy 의견과 목표가를 제시했습니다.",
-            "현재가 354,000원 대비 목표가는 424,800원입니다.",
-            "2026-12-12 종가 354,000원 대비 괴리는 20%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-19",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month1": {
-              "asOfDate": "2027-01-11",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-03-12",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:035420": {
-      "ticker": "035420",
-      "name": "NAVER",
-      "market": "korea",
-      "latestReportDate": "2026-12-09",
-      "latestBroker": "미래에셋증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 203175,
-      "latestCurrentPrice": 150500,
-      "latestBasePrice": 150500,
-      "avgUpside": 35,
-      "reportCount": 1,
-      "reasonSummary": "NAVER 실적 개선 기대. 미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다. 2026-12-09 종가 대비 목표가 괴리는 35%입니다.",
-      "reasonBullets": [
-        "미래에셋증권가 2026-12-09에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 150,500원 대비 목표가는 203,175원입니다.",
-        "2026-12-09 종가 150,500원 대비 괴리는 35%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "NAVER 실적 개선 기대",
-        "bullets": [
-          "NAVER 실적 개선 기대",
-          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
-          "미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
-          "미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다.",
-          "2026-12-09 종가 대비 목표가 괴리는 35%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 150,500원 대비 목표가 203,175원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
-          "미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다.",
-          "2026-12-09 종가 대비 목표가 괴리는 35%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
-        "bullets": [
-          "NAVER 실적 개선 기대  NAVER 실적 개선 기대.",
-          "미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다.",
-          "2026-12-09 종가 대비 목표가 괴리는 35%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-12-09",
-          "ticker": "035420",
-          "name": "NAVER",
-          "market": "korea",
-          "broker": "미래에셋증권",
-          "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 203175,
-          "currentPrice": 150500,
-          "basePrice": 150500,
-          "basePriceDate": "2026-12-09",
-          "upside": 35,
-          "sourceUrl": "",
-          "reportTitle": "NAVER 실적 개선 기대",
-          "reasonSummary": "NAVER 실적 개선 기대. 미래에셋증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 35.0%입니다. 2026-12-09 종가 대비 목표가 괴리는 35%입니다.",
-          "reasonBullets": [
-            "미래에셋증권가 2026-12-09에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 150,500원 대비 목표가는 203,175원입니다.",
-            "2026-12-09 종가 150,500원 대비 괴리는 35%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-16",
+              "asOfDate": "2026-12-11",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1659,7 +1761,7 @@
               "status": "unavailable"
             },
             "month1": {
-              "asOfDate": "2027-01-08",
+              "asOfDate": "2027-01-03",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1667,7 +1769,7 @@
               "status": "pending"
             },
             "month3": {
-              "asOfDate": "2027-03-09",
+              "asOfDate": "2027-03-04",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -1682,74 +1784,278 @@
       "ticker": "035720",
       "name": "카카오",
       "market": "korea",
-      "latestReportDate": "2026-12-03",
-      "latestBroker": "삼성증권",
-      "latestOpinion": "Buy",
-      "latestTargetPrice": 41090,
-      "latestCurrentPrice": 29350,
-      "latestBasePrice": 29350,
+      "latestReportDate": "2026-12-04",
+      "latestBroker": "하나증권",
+      "latestOpinion": "매수",
+      "latestTargetPrice": 41230,
+      "latestCurrentPrice": 29450,
+      "latestBasePrice": 29450,
       "avgUpside": 40,
       "reportCount": 1,
-      "reasonSummary": "카카오 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다. 2026-12-03 종가 대비 목표가 괴리는 40%입니다.",
+      "reasonSummary": "카카오 실적 개선 기대. 하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 40%입니다.",
       "reasonBullets": [
-        "삼성증권가 2026-12-03에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 29,350원 대비 목표가는 41,090원입니다.",
-        "2026-12-03 종가 29,350원 대비 괴리는 40%입니다."
+        "하나증권가 2026-12-04에 매수 의견과 목표가를 제시했습니다.",
+        "현재가 29,450원 대비 목표가는 41,230원입니다.",
+        "2026-12-04 종가 29,450원 대비 괴리는 40%입니다."
       ],
       "investmentLogic": {
         "summary": "카카오 실적 개선 기대",
         "bullets": [
           "카카오 실적 개선 기대",
           "카카오 실적 개선 기대  카카오 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다."
+          "하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
           "카카오 실적 개선 기대  카카오 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다.",
-          "2026-12-03 종가 대비 목표가 괴리는 40%입니다."
+          "하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 40%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 29,350원 대비 목표가 41,090원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 29,450원 대비 목표가 41,230원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
           "카카오 실적 개선 기대  카카오 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다.",
-          "2026-12-03 종가 대비 목표가 괴리는 40%입니다."
+          "하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 40%입니다."
         ]
       },
       "sectorCycle": {
         "summary": "카카오 실적 개선 기대  카카오 실적 개선 기대.",
         "bullets": [
           "카카오 실적 개선 기대  카카오 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다.",
-          "2026-12-03 종가 대비 목표가 괴리는 40%입니다."
+          "하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 40%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-04",
+          "ticker": "035720",
+          "name": "카카오",
+          "market": "korea",
+          "broker": "하나증권",
+          "analyst": "",
+          "opinion": "매수",
+          "targetPrice": 41230,
+          "currentPrice": 29450,
+          "basePrice": 29450,
+          "basePriceDate": "2026-12-04",
+          "upside": 40,
+          "sourceUrl": "",
+          "reportTitle": "카카오 실적 개선 기대",
+          "reasonSummary": "카카오 실적 개선 기대. 하나증권가 매수 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 40%입니다.",
+          "reasonBullets": [
+            "하나증권가 2026-12-04에 매수 의견과 목표가를 제시했습니다.",
+            "현재가 29,450원 대비 목표가는 41,230원입니다.",
+            "2026-12-04 종가 29,450원 대비 괴리는 40%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-11",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "unavailable"
+            },
+            "month1": {
+              "asOfDate": "2027-01-03",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-04",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:015760": {
+      "ticker": "015760",
+      "name": "한국전력",
+      "market": "korea",
+      "latestReportDate": "2026-12-04",
+      "latestBroker": "KB증권",
+      "latestOpinion": "Buy",
+      "latestTargetPrice": 29249,
+      "latestCurrentPrice": 26350,
+      "latestBasePrice": 26350,
+      "avgUpside": 11,
+      "reportCount": 1,
+      "reasonSummary": "한국전력 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 11%입니다.",
+      "reasonBullets": [
+        "KB증권가 2026-12-04에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 26,350원 대비 목표가는 29,249원입니다.",
+        "2026-12-04 종가 26,350원 대비 괴리는 11%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "한국전력 실적 개선 기대",
+        "bullets": [
+          "한국전력 실적 개선 기대",
+          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 11%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 26,350원 대비 목표가 29,249원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 11%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
+        "bullets": [
+          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다.",
+          "2026-12-04 종가 대비 목표가 괴리는 11%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-12-04",
+          "ticker": "015760",
+          "name": "한국전력",
+          "market": "korea",
+          "broker": "KB증권",
+          "analyst": "",
+          "opinion": "Buy",
+          "targetPrice": 29249,
+          "currentPrice": 26350,
+          "basePrice": 26350,
+          "basePriceDate": "2026-12-04",
+          "upside": 11,
+          "sourceUrl": "",
+          "reportTitle": "한국전력 실적 개선 기대",
+          "reasonSummary": "한국전력 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다. 2026-12-04 종가 대비 목표가 괴리는 11%입니다.",
+          "reasonBullets": [
+            "KB증권가 2026-12-04에 Buy 의견과 목표가를 제시했습니다.",
+            "현재가 26,350원 대비 목표가는 29,249원입니다.",
+            "2026-12-04 종가 26,350원 대비 괴리는 11%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-11",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "unavailable"
+            },
+            "month1": {
+              "asOfDate": "2027-01-03",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-03-04",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:096770": {
+      "ticker": "096770",
+      "name": "SK이노베이션",
+      "market": "korea",
+      "latestReportDate": "2026-12-03",
+      "latestBroker": "신한투자증권",
+      "latestOpinion": "Buy",
+      "latestTargetPrice": 110194,
+      "latestCurrentPrice": 92600,
+      "latestBasePrice": 92600,
+      "avgUpside": 19,
+      "reportCount": 1,
+      "reasonSummary": "SK이노베이션 실적 개선 기대. 신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다. 2026-12-03 종가 대비 목표가 괴리는 19%입니다.",
+      "reasonBullets": [
+        "신한투자증권가 2026-12-03에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 92,600원 대비 목표가는 110,194원입니다.",
+        "2026-12-03 종가 92,600원 대비 괴리는 19%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "SK이노베이션 실적 개선 기대",
+        "bullets": [
+          "SK이노베이션 실적 개선 기대",
+          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
+          "신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
+          "신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다.",
+          "2026-12-03 종가 대비 목표가 괴리는 19%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 92,600원 대비 목표가 110,194원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
+          "신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다.",
+          "2026-12-03 종가 대비 목표가 괴리는 19%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
+        "bullets": [
+          "SK이노베이션 실적 개선 기대  SK이노베이션 실적 개선 기대.",
+          "신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다.",
+          "2026-12-03 종가 대비 목표가 괴리는 19%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-12-03",
-          "ticker": "035720",
-          "name": "카카오",
+          "ticker": "096770",
+          "name": "SK이노베이션",
           "market": "korea",
-          "broker": "삼성증권",
+          "broker": "신한투자증권",
           "analyst": "",
           "opinion": "Buy",
-          "targetPrice": 41090,
-          "currentPrice": 29350,
-          "basePrice": 29350,
+          "targetPrice": 110194,
+          "currentPrice": 92600,
+          "basePrice": 92600,
           "basePriceDate": "2026-12-03",
-          "upside": 40,
+          "upside": 19,
           "sourceUrl": "",
-          "reportTitle": "카카오 실적 개선 기대",
-          "reasonSummary": "카카오 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 40.0%입니다. 2026-12-03 종가 대비 목표가 괴리는 40%입니다.",
+          "reportTitle": "SK이노베이션 실적 개선 기대",
+          "reasonSummary": "SK이노베이션 실적 개선 기대. 신한투자증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 19.0%입니다. 2026-12-03 종가 대비 목표가 괴리는 19%입니다.",
           "reasonBullets": [
-            "삼성증권가 2026-12-03에 Buy 의견과 목표가를 제시했습니다.",
-            "현재가 29,350원 대비 목표가는 41,090원입니다.",
-            "2026-12-03 종가 29,350원 대비 괴리는 40%입니다."
+            "신한투자증권가 2026-12-03에 Buy 의견과 목표가를 제시했습니다.",
+            "현재가 92,600원 대비 목표가는 110,194원입니다.",
+            "2026-12-03 종가 92,600원 대비 괴리는 19%입니다."
           ],
           "performance": {
             "week1": {
@@ -1780,282 +2086,78 @@
         }
       ]
     },
-    "korea:000270": {
-      "ticker": "000270",
-      "name": "기아",
-      "market": "korea",
-      "latestReportDate": "2026-12-01",
-      "latestBroker": "삼성증권",
-      "latestOpinion": "Buy",
-      "latestTargetPrice": 114224,
-      "latestCurrentPrice": 96800,
-      "latestBasePrice": 96800,
-      "avgUpside": 18,
-      "reportCount": 1,
-      "reasonSummary": "기아 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다. 2026-12-01 종가 대비 목표가 괴리는 18%입니다.",
-      "reasonBullets": [
-        "삼성증권가 2026-12-01에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 96,800원 대비 목표가는 114,224원입니다.",
-        "2026-12-01 종가 96,800원 대비 괴리는 18%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "기아 실적 개선 기대",
-        "bullets": [
-          "기아 실적 개선 기대",
-          "기아 실적 개선 기대  기아 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "기아 실적 개선 기대  기아 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다.",
-          "2026-12-01 종가 대비 목표가 괴리는 18%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 96,800원 대비 목표가 114,224원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "기아 실적 개선 기대  기아 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다.",
-          "2026-12-01 종가 대비 목표가 괴리는 18%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "기아 실적 개선 기대  기아 실적 개선 기대.",
-        "bullets": [
-          "기아 실적 개선 기대  기아 실적 개선 기대.",
-          "삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다.",
-          "2026-12-01 종가 대비 목표가 괴리는 18%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-12-01",
-          "ticker": "000270",
-          "name": "기아",
-          "market": "korea",
-          "broker": "삼성증권",
-          "analyst": "",
-          "opinion": "Buy",
-          "targetPrice": 114224,
-          "currentPrice": 96800,
-          "basePrice": 96800,
-          "basePriceDate": "2026-12-01",
-          "upside": 18,
-          "sourceUrl": "",
-          "reportTitle": "기아 실적 개선 기대",
-          "reasonSummary": "기아 실적 개선 기대. 삼성증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다. 2026-12-01 종가 대비 목표가 괴리는 18%입니다.",
-          "reasonBullets": [
-            "삼성증권가 2026-12-01에 Buy 의견과 목표가를 제시했습니다.",
-            "현재가 96,800원 대비 목표가는 114,224원입니다.",
-            "2026-12-01 종가 96,800원 대비 괴리는 18%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-08",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "unavailable"
-            },
-            "month1": {
-              "asOfDate": "2026-12-31",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-03-01",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:006400": {
-      "ticker": "006400",
-      "name": "삼성SDI",
-      "market": "korea",
-      "latestReportDate": "2026-11-30",
-      "latestBroker": "신한투자증권",
-      "latestOpinion": "적극매수",
-      "latestTargetPrice": 604160,
-      "latestCurrentPrice": 472000,
-      "latestBasePrice": 472000,
-      "avgUpside": 28,
-      "reportCount": 1,
-      "reasonSummary": "삼성SDI 실적 개선 기대. 신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다. 2026-11-30 종가 대비 목표가 괴리는 28%입니다.",
-      "reasonBullets": [
-        "신한투자증권가 2026-11-30에 적극매수 의견과 목표가를 제시했습니다.",
-        "현재가 472,000원 대비 목표가는 604,160원입니다.",
-        "2026-11-30 종가 472,000원 대비 괴리는 28%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "삼성SDI 실적 개선 기대",
-        "bullets": [
-          "삼성SDI 실적 개선 기대",
-          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
-          "신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
-          "신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다.",
-          "2026-11-30 종가 대비 목표가 괴리는 28%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 472,000원 대비 목표가 604,160원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
-          "신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다.",
-          "2026-11-30 종가 대비 목표가 괴리는 28%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
-        "bullets": [
-          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
-          "신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다.",
-          "2026-11-30 종가 대비 목표가 괴리는 28%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-11-30",
-          "ticker": "006400",
-          "name": "삼성SDI",
-          "market": "korea",
-          "broker": "신한투자증권",
-          "analyst": "",
-          "opinion": "적극매수",
-          "targetPrice": 604160,
-          "currentPrice": 472000,
-          "basePrice": 472000,
-          "basePriceDate": "2026-11-30",
-          "upside": 28,
-          "sourceUrl": "",
-          "reportTitle": "삼성SDI 실적 개선 기대",
-          "reasonSummary": "삼성SDI 실적 개선 기대. 신한투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다. 2026-11-30 종가 대비 목표가 괴리는 28%입니다.",
-          "reasonBullets": [
-            "신한투자증권가 2026-11-30에 적극매수 의견과 목표가를 제시했습니다.",
-            "현재가 472,000원 대비 목표가는 604,160원입니다.",
-            "2026-11-30 종가 472,000원 대비 괴리는 28%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-07",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "unavailable"
-            },
-            "month1": {
-              "asOfDate": "2026-12-30",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-02-28",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:012330": {
-      "ticker": "012330",
-      "name": "현대모비스",
+    "korea:028260": {
+      "ticker": "028260",
+      "name": "삼성물산",
       "market": "korea",
       "latestReportDate": "2026-11-29",
-      "latestBroker": "삼성증권",
-      "latestOpinion": "매수",
-      "latestTargetPrice": 498600,
-      "latestCurrentPrice": 415500,
-      "latestBasePrice": 415500,
-      "avgUpside": 20,
+      "latestBroker": "KB증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 343940,
+      "latestCurrentPrice": 296500,
+      "latestBasePrice": 296500,
+      "avgUpside": 16,
       "reportCount": 1,
-      "reasonSummary": "현대모비스 실적 개선 기대. 삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-11-29 종가 대비 목표가 괴리는 20%입니다.",
+      "reasonSummary": "삼성물산 실적 개선 기대. KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다. 2026-11-29 종가 대비 목표가 괴리는 16%입니다.",
       "reasonBullets": [
-        "삼성증권가 2026-11-29에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 415,500원 대비 목표가는 498,600원입니다.",
-        "2026-11-29 종가 415,500원 대비 괴리는 20%입니다."
+        "KB증권가 2026-11-29에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 296,500원 대비 목표가는 343,940원입니다.",
+        "2026-11-29 종가 296,500원 대비 괴리는 16%입니다."
       ],
       "investmentLogic": {
-        "summary": "현대모비스 실적 개선 기대",
+        "summary": "삼성물산 실적 개선 기대",
         "bullets": [
-          "현대모비스 실적 개선 기대",
-          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
-          "삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다."
+          "삼성물산 실적 개선 기대",
+          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
-          "삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
-          "2026-11-29 종가 대비 목표가 괴리는 20%입니다."
+          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다.",
+          "2026-11-29 종가 대비 목표가 괴리는 16%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 415,500원 대비 목표가 498,600원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 296,500원 대비 목표가 343,940원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
-          "삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
-          "2026-11-29 종가 대비 목표가 괴리는 20%입니다."
+          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다.",
+          "2026-11-29 종가 대비 목표가 괴리는 16%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
+        "summary": "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
         "bullets": [
-          "현대모비스 실적 개선 기대  현대모비스 실적 개선 기대.",
-          "삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
-          "2026-11-29 종가 대비 목표가 괴리는 20%입니다."
+          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다.",
+          "2026-11-29 종가 대비 목표가 괴리는 16%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-11-29",
-          "ticker": "012330",
-          "name": "현대모비스",
+          "ticker": "028260",
+          "name": "삼성물산",
           "market": "korea",
-          "broker": "삼성증권",
+          "broker": "KB증권",
           "analyst": "",
-          "opinion": "매수",
-          "targetPrice": 498600,
-          "currentPrice": 415500,
-          "basePrice": 415500,
+          "opinion": "적극매수",
+          "targetPrice": 343940,
+          "currentPrice": 296500,
+          "basePrice": 296500,
           "basePriceDate": "2026-11-29",
-          "upside": 20,
+          "upside": 16,
           "sourceUrl": "",
-          "reportTitle": "현대모비스 실적 개선 기대",
-          "reasonSummary": "현대모비스 실적 개선 기대. 삼성증권가 매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-11-29 종가 대비 목표가 괴리는 20%입니다.",
+          "reportTitle": "삼성물산 실적 개선 기대",
+          "reasonSummary": "삼성물산 실적 개선 기대. KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다. 2026-11-29 종가 대비 목표가 괴리는 16%입니다.",
           "reasonBullets": [
-            "삼성증권가 2026-11-29에 매수 의견과 목표가를 제시했습니다.",
-            "현재가 415,500원 대비 목표가는 498,600원입니다.",
-            "2026-11-29 종가 415,500원 대비 괴리는 20%입니다."
+            "KB증권가 2026-11-29에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 296,500원 대비 목표가는 343,940원입니다.",
+            "2026-11-29 종가 296,500원 대비 괴리는 16%입니다."
           ],
           "performance": {
             "week1": {
@@ -2086,78 +2188,78 @@
         }
       ]
     },
-    "korea:034730": {
-      "ticker": "034730",
-      "name": "SK",
+    "korea:373220": {
+      "ticker": "373220",
+      "name": "LG에너지솔루션",
       "market": "korea",
       "latestReportDate": "2026-11-28",
-      "latestBroker": "한국투자증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 643500,
-      "latestCurrentPrice": 550000,
-      "latestBasePrice": 550000,
-      "avgUpside": 17,
+      "latestBroker": "미래에셋증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 421800,
+      "latestCurrentPrice": 351500,
+      "latestBasePrice": 351500,
+      "avgUpside": 20,
       "reportCount": 1,
-      "reasonSummary": "SK 실적 개선 기대. 한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 17%입니다.",
+      "reasonSummary": "LG에너지솔루션 실적 개선 기대. 미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 20%입니다.",
       "reasonBullets": [
-        "한국투자증권가 2026-11-28에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 550,000원 대비 목표가는 643,500원입니다.",
-        "2026-11-28 종가 550,000원 대비 괴리는 17%입니다."
+        "미래에셋증권가 2026-11-28에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 351,500원 대비 목표가는 421,800원입니다.",
+        "2026-11-28 종가 351,500원 대비 괴리는 20%입니다."
       ],
       "investmentLogic": {
-        "summary": "SK 실적 개선 기대",
+        "summary": "LG에너지솔루션 실적 개선 기대",
         "bullets": [
-          "SK 실적 개선 기대",
-          "SK 실적 개선 기대  SK 실적 개선 기대.",
-          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다."
+          "LG에너지솔루션 실적 개선 기대",
+          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
+          "미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "SK 실적 개선 기대  SK 실적 개선 기대.",
-          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다.",
-          "2026-11-28 종가 대비 목표가 괴리는 17%입니다."
+          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
+          "미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
+          "2026-11-28 종가 대비 목표가 괴리는 20%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 550,000원 대비 목표가 643,500원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 351,500원 대비 목표가 421,800원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "SK 실적 개선 기대  SK 실적 개선 기대.",
-          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다.",
-          "2026-11-28 종가 대비 목표가 괴리는 17%입니다."
+          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
+          "미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
+          "2026-11-28 종가 대비 목표가 괴리는 20%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "SK 실적 개선 기대  SK 실적 개선 기대.",
+        "summary": "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
         "bullets": [
-          "SK 실적 개선 기대  SK 실적 개선 기대.",
-          "한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다.",
-          "2026-11-28 종가 대비 목표가 괴리는 17%입니다."
+          "LG에너지솔루션 실적 개선 기대  LG에너지솔루션 실적 개선 기대.",
+          "미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다.",
+          "2026-11-28 종가 대비 목표가 괴리는 20%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-11-28",
-          "ticker": "034730",
-          "name": "SK",
+          "ticker": "373220",
+          "name": "LG에너지솔루션",
           "market": "korea",
-          "broker": "한국투자증권",
+          "broker": "미래에셋증권",
           "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 643500,
-          "currentPrice": 550000,
-          "basePrice": 550000,
+          "opinion": "적극매수",
+          "targetPrice": 421800,
+          "currentPrice": 351500,
+          "basePrice": 351500,
           "basePriceDate": "2026-11-28",
-          "upside": 17,
+          "upside": 20,
           "sourceUrl": "",
-          "reportTitle": "SK 실적 개선 기대",
-          "reasonSummary": "SK 실적 개선 기대. 한국투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 17%입니다.",
+          "reportTitle": "LG에너지솔루션 실적 개선 기대",
+          "reasonSummary": "LG에너지솔루션 실적 개선 기대. 미래에셋증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 20.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 20%입니다.",
           "reasonBullets": [
-            "한국투자증권가 2026-11-28에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 550,000원 대비 목표가는 643,500원입니다.",
-            "2026-11-28 종가 550,000원 대비 괴리는 17%입니다."
+            "미래에셋증권가 2026-11-28에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 351,500원 대비 목표가는 421,800원입니다.",
+            "2026-11-28 종가 351,500원 대비 괴리는 20%입니다."
           ],
           "performance": {
             "week1": {
@@ -2192,78 +2294,282 @@
       "ticker": "051910",
       "name": "LG화학",
       "market": "korea",
-      "latestReportDate": "2026-11-26",
-      "latestBroker": "KB증권",
-      "latestOpinion": "Buy",
-      "latestTargetPrice": 337500,
-      "latestCurrentPrice": 270000,
-      "latestBasePrice": 270000,
+      "latestReportDate": "2026-11-28",
+      "latestBroker": "삼성증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 336250,
+      "latestCurrentPrice": 269000,
+      "latestBasePrice": 269000,
       "avgUpside": 25,
       "reportCount": 1,
-      "reasonSummary": "LG화학 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 25%입니다.",
+      "reasonSummary": "LG화학 실적 개선 기대. 삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 25%입니다.",
       "reasonBullets": [
-        "KB증권가 2026-11-26에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 270,000원 대비 목표가는 337,500원입니다.",
-        "2026-11-26 종가 270,000원 대비 괴리는 25%입니다."
+        "삼성증권가 2026-11-28에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 269,000원 대비 목표가는 336,250원입니다.",
+        "2026-11-28 종가 269,000원 대비 괴리는 25%입니다."
       ],
       "investmentLogic": {
         "summary": "LG화학 실적 개선 기대",
         "bullets": [
           "LG화학 실적 개선 기대",
           "LG화학 실적 개선 기대  LG화학 실적 개선 기대.",
-          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다."
+          "삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
           "LG화학 실적 개선 기대  LG화학 실적 개선 기대.",
-          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 25%입니다."
+          "삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
+          "2026-11-28 종가 대비 목표가 괴리는 25%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 270,000원 대비 목표가 337,500원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 269,000원 대비 목표가 336,250원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
           "LG화학 실적 개선 기대  LG화학 실적 개선 기대.",
-          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 25%입니다."
+          "삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
+          "2026-11-28 종가 대비 목표가 괴리는 25%입니다."
         ]
       },
       "sectorCycle": {
         "summary": "LG화학 실적 개선 기대  LG화학 실적 개선 기대.",
         "bullets": [
           "LG화학 실적 개선 기대  LG화학 실적 개선 기대.",
-          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 25%입니다."
+          "삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다.",
+          "2026-11-28 종가 대비 목표가 괴리는 25%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-11-28",
+          "ticker": "051910",
+          "name": "LG화학",
+          "market": "korea",
+          "broker": "삼성증권",
+          "analyst": "",
+          "opinion": "적극매수",
+          "targetPrice": 336250,
+          "currentPrice": 269000,
+          "basePrice": 269000,
+          "basePriceDate": "2026-11-28",
+          "upside": 25,
+          "sourceUrl": "",
+          "reportTitle": "LG화학 실적 개선 기대",
+          "reasonSummary": "LG화학 실적 개선 기대. 삼성증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-11-28 종가 대비 목표가 괴리는 25%입니다.",
+          "reasonBullets": [
+            "삼성증권가 2026-11-28에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 269,000원 대비 목표가는 336,250원입니다.",
+            "2026-11-28 종가 269,000원 대비 괴리는 25%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-05",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "unavailable"
+            },
+            "month1": {
+              "asOfDate": "2026-12-28",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-02-26",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:066570": {
+      "ticker": "066570",
+      "name": "LG전자",
+      "market": "korea",
+      "latestReportDate": "2026-11-26",
+      "latestBroker": "하나증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 199260,
+      "latestCurrentPrice": 162000,
+      "latestBasePrice": 162000,
+      "avgUpside": 23,
+      "reportCount": 1,
+      "reasonSummary": "LG전자 실적 개선 기대. 하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 23%입니다.",
+      "reasonBullets": [
+        "하나증권가 2026-11-26에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 162,000원 대비 목표가는 199,260원입니다.",
+        "2026-11-26 종가 162,000원 대비 괴리는 23%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "LG전자 실적 개선 기대",
+        "bullets": [
+          "LG전자 실적 개선 기대",
+          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
+          "하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
+          "하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다.",
+          "2026-11-26 종가 대비 목표가 괴리는 23%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 162,000원 대비 목표가 199,260원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
+          "하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다.",
+          "2026-11-26 종가 대비 목표가 괴리는 23%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
+        "bullets": [
+          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
+          "하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다.",
+          "2026-11-26 종가 대비 목표가 괴리는 23%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-11-26",
-          "ticker": "051910",
-          "name": "LG화학",
+          "ticker": "066570",
+          "name": "LG전자",
+          "market": "korea",
+          "broker": "하나증권",
+          "analyst": "",
+          "opinion": "적극매수",
+          "targetPrice": 199260,
+          "currentPrice": 162000,
+          "basePrice": 162000,
+          "basePriceDate": "2026-11-26",
+          "upside": 23,
+          "sourceUrl": "",
+          "reportTitle": "LG전자 실적 개선 기대",
+          "reasonSummary": "LG전자 실적 개선 기대. 하나증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 23%입니다.",
+          "reasonBullets": [
+            "하나증권가 2026-11-26에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 162,000원 대비 목표가는 199,260원입니다.",
+            "2026-11-26 종가 162,000원 대비 괴리는 23%입니다."
+          ],
+          "performance": {
+            "week1": {
+              "asOfDate": "2026-12-03",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "unavailable"
+            },
+            "month1": {
+              "asOfDate": "2026-12-26",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            },
+            "month3": {
+              "asOfDate": "2027-02-24",
+              "closePrice": 0,
+              "returnPct": 0,
+              "targetProgressPct": 0,
+              "success": false,
+              "status": "pending"
+            }
+          }
+        }
+      ]
+    },
+    "korea:003550": {
+      "ticker": "003550",
+      "name": "LG",
+      "market": "korea",
+      "latestReportDate": "2026-11-25",
+      "latestBroker": "KB증권",
+      "latestOpinion": "Buy",
+      "latestTargetPrice": 115373,
+      "latestCurrentPrice": 102100,
+      "latestBasePrice": 102100,
+      "avgUpside": 13,
+      "reportCount": 1,
+      "reasonSummary": "LG 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다. 2026-11-25 종가 대비 목표가 괴리는 13%입니다.",
+      "reasonBullets": [
+        "KB증권가 2026-11-25에 Buy 의견과 목표가를 제시했습니다.",
+        "현재가 102,100원 대비 목표가는 115,373원입니다.",
+        "2026-11-25 종가 102,100원 대비 괴리는 13%입니다."
+      ],
+      "investmentLogic": {
+        "summary": "LG 실적 개선 기대",
+        "bullets": [
+          "LG 실적 개선 기대",
+          "LG 실적 개선 기대  LG 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다."
+        ]
+      },
+      "estimateRevision": {
+        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
+        "bullets": [
+          "LG 실적 개선 기대  LG 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다.",
+          "2026-11-25 종가 대비 목표가 괴리는 13%입니다."
+        ],
+        "signal": "up"
+      },
+      "valuation": {
+        "summary": "현재가 102,100원 대비 목표가 115,373원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "bullets": [
+          "LG 실적 개선 기대  LG 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다.",
+          "2026-11-25 종가 대비 목표가 괴리는 13%입니다."
+        ]
+      },
+      "sectorCycle": {
+        "summary": "LG 실적 개선 기대  LG 실적 개선 기대.",
+        "bullets": [
+          "LG 실적 개선 기대  LG 실적 개선 기대.",
+          "KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다.",
+          "2026-11-25 종가 대비 목표가 괴리는 13%입니다."
+        ]
+      },
+      "relatedReports": [
+        {
+          "date": "2026-11-25",
+          "ticker": "003550",
+          "name": "LG",
           "market": "korea",
           "broker": "KB증권",
           "analyst": "",
           "opinion": "Buy",
-          "targetPrice": 337500,
-          "currentPrice": 270000,
-          "basePrice": 270000,
-          "basePriceDate": "2026-11-26",
-          "upside": 25,
+          "targetPrice": 115373,
+          "currentPrice": 102100,
+          "basePrice": 102100,
+          "basePriceDate": "2026-11-25",
+          "upside": 13,
           "sourceUrl": "",
-          "reportTitle": "LG화학 실적 개선 기대",
-          "reasonSummary": "LG화학 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 25.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 25%입니다.",
+          "reportTitle": "LG 실적 개선 기대",
+          "reasonSummary": "LG 실적 개선 기대. KB증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 13.0%입니다. 2026-11-25 종가 대비 목표가 괴리는 13%입니다.",
           "reasonBullets": [
-            "KB증권가 2026-11-26에 Buy 의견과 목표가를 제시했습니다.",
-            "현재가 270,000원 대비 목표가는 337,500원입니다.",
-            "2026-11-26 종가 270,000원 대비 괴리는 25%입니다."
+            "KB증권가 2026-11-25에 Buy 의견과 목표가를 제시했습니다.",
+            "현재가 102,100원 대비 목표가는 115,373원입니다.",
+            "2026-11-25 종가 102,100원 대비 괴리는 13%입니다."
           ],
           "performance": {
             "week1": {
-              "asOfDate": "2026-12-03",
+              "asOfDate": "2026-12-02",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -2271,7 +2577,7 @@
               "status": "unavailable"
             },
             "month1": {
-              "asOfDate": "2026-12-26",
+              "asOfDate": "2026-12-25",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -2279,7 +2585,7 @@
               "status": "pending"
             },
             "month3": {
-              "asOfDate": "2027-02-24",
+              "asOfDate": "2027-02-23",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -2290,282 +2596,78 @@
         }
       ]
     },
-    "korea:003670": {
-      "ticker": "003670",
-      "name": "포스코퓨처엠",
-      "market": "korea",
-      "latestReportDate": "2026-11-26",
-      "latestBroker": "KB증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 227416,
-      "latestCurrentPrice": 183400,
-      "latestBasePrice": 183400,
-      "avgUpside": 24,
-      "reportCount": 1,
-      "reasonSummary": "포스코퓨처엠 실적 개선 기대. KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 24%입니다.",
-      "reasonBullets": [
-        "KB증권가 2026-11-26에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 183,400원 대비 목표가는 227,416원입니다.",
-        "2026-11-26 종가 183,400원 대비 괴리는 24%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "포스코퓨처엠 실적 개선 기대",
-        "bullets": [
-          "포스코퓨처엠 실적 개선 기대",
-          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
-          "KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
-          "KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 24%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 183,400원 대비 목표가 227,416원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
-          "KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 24%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
-        "bullets": [
-          "포스코퓨처엠 실적 개선 기대  포스코퓨처엠 실적 개선 기대.",
-          "KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 24%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-11-26",
-          "ticker": "003670",
-          "name": "포스코퓨처엠",
-          "market": "korea",
-          "broker": "KB증권",
-          "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 227416,
-          "currentPrice": 183400,
-          "basePrice": 183400,
-          "basePriceDate": "2026-11-26",
-          "upside": 24,
-          "sourceUrl": "",
-          "reportTitle": "포스코퓨처엠 실적 개선 기대",
-          "reasonSummary": "포스코퓨처엠 실적 개선 기대. KB증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 24.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 24%입니다.",
-          "reasonBullets": [
-            "KB증권가 2026-11-26에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 183,400원 대비 목표가는 227,416원입니다.",
-            "2026-11-26 종가 183,400원 대비 괴리는 24%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-03",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "unavailable"
-            },
-            "month1": {
-              "asOfDate": "2026-12-26",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-02-24",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:015760": {
-      "ticker": "015760",
-      "name": "한국전력",
-      "market": "korea",
-      "latestReportDate": "2026-11-26",
-      "latestBroker": "NH투자증권",
-      "latestOpinion": "매수",
-      "latestTargetPrice": 29415,
-      "latestCurrentPrice": 26500,
-      "latestBasePrice": 26500,
-      "avgUpside": 11,
-      "reportCount": 1,
-      "reasonSummary": "한국전력 실적 개선 기대. NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 11%입니다.",
-      "reasonBullets": [
-        "NH투자증권가 2026-11-26에 매수 의견과 목표가를 제시했습니다.",
-        "현재가 26,500원 대비 목표가는 29,415원입니다.",
-        "2026-11-26 종가 26,500원 대비 괴리는 11%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "한국전력 실적 개선 기대",
-        "bullets": [
-          "한국전력 실적 개선 기대",
-          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
-          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
-          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 11%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 26,500원 대비 목표가 29,415원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
-          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 11%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
-        "bullets": [
-          "한국전력 실적 개선 기대  한국전력 실적 개선 기대.",
-          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다.",
-          "2026-11-26 종가 대비 목표가 괴리는 11%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-11-26",
-          "ticker": "015760",
-          "name": "한국전력",
-          "market": "korea",
-          "broker": "NH투자증권",
-          "analyst": "",
-          "opinion": "매수",
-          "targetPrice": 29415,
-          "currentPrice": 26500,
-          "basePrice": 26500,
-          "basePriceDate": "2026-11-26",
-          "upside": 11,
-          "sourceUrl": "",
-          "reportTitle": "한국전력 실적 개선 기대",
-          "reasonSummary": "한국전력 실적 개선 기대. NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 11.0%입니다. 2026-11-26 종가 대비 목표가 괴리는 11%입니다.",
-          "reasonBullets": [
-            "NH투자증권가 2026-11-26에 매수 의견과 목표가를 제시했습니다.",
-            "현재가 26,500원 대비 목표가는 29,415원입니다.",
-            "2026-11-26 종가 26,500원 대비 괴리는 11%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-12-03",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "unavailable"
-            },
-            "month1": {
-              "asOfDate": "2026-12-26",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-02-24",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:005380": {
-      "ticker": "005380",
-      "name": "현대차",
+    "korea:034730": {
+      "ticker": "034730",
+      "name": "SK",
       "market": "korea",
       "latestReportDate": "2026-11-24",
-      "latestBroker": "키움증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 335500,
-      "latestCurrentPrice": 275000,
-      "latestBasePrice": 275000,
-      "avgUpside": 22,
+      "latestBroker": "NH투자증권",
+      "latestOpinion": "매수",
+      "latestTargetPrice": 623610,
+      "latestCurrentPrice": 533000,
+      "latestBasePrice": 533000,
+      "avgUpside": 17,
       "reportCount": 1,
-      "reasonSummary": "현대차 실적 개선 기대. 키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다. 2026-11-24 종가 대비 목표가 괴리는 22%입니다.",
+      "reasonSummary": "SK 실적 개선 기대. NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다. 2026-11-24 종가 대비 목표가 괴리는 17%입니다.",
       "reasonBullets": [
-        "키움증권가 2026-11-24에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 275,000원 대비 목표가는 335,500원입니다.",
-        "2026-11-24 종가 275,000원 대비 괴리는 22%입니다."
+        "NH투자증권가 2026-11-24에 매수 의견과 목표가를 제시했습니다.",
+        "현재가 533,000원 대비 목표가는 623,610원입니다.",
+        "2026-11-24 종가 533,000원 대비 괴리는 17%입니다."
       ],
       "investmentLogic": {
-        "summary": "현대차 실적 개선 기대",
+        "summary": "SK 실적 개선 기대",
         "bullets": [
-          "현대차 실적 개선 기대",
-          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
-          "키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다."
+          "SK 실적 개선 기대",
+          "SK 실적 개선 기대  SK 실적 개선 기대.",
+          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
-          "키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다.",
-          "2026-11-24 종가 대비 목표가 괴리는 22%입니다."
+          "SK 실적 개선 기대  SK 실적 개선 기대.",
+          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다.",
+          "2026-11-24 종가 대비 목표가 괴리는 17%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 275,000원 대비 목표가 335,500원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 533,000원 대비 목표가 623,610원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
-          "키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다.",
-          "2026-11-24 종가 대비 목표가 괴리는 22%입니다."
+          "SK 실적 개선 기대  SK 실적 개선 기대.",
+          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다.",
+          "2026-11-24 종가 대비 목표가 괴리는 17%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "현대차 실적 개선 기대  현대차 실적 개선 기대.",
+        "summary": "SK 실적 개선 기대  SK 실적 개선 기대.",
         "bullets": [
-          "현대차 실적 개선 기대  현대차 실적 개선 기대.",
-          "키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다.",
-          "2026-11-24 종가 대비 목표가 괴리는 22%입니다."
+          "SK 실적 개선 기대  SK 실적 개선 기대.",
+          "NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다.",
+          "2026-11-24 종가 대비 목표가 괴리는 17%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-11-24",
-          "ticker": "005380",
-          "name": "현대차",
+          "ticker": "034730",
+          "name": "SK",
           "market": "korea",
-          "broker": "키움증권",
+          "broker": "NH투자증권",
           "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 335500,
-          "currentPrice": 275000,
-          "basePrice": 275000,
+          "opinion": "매수",
+          "targetPrice": 623610,
+          "currentPrice": 533000,
+          "basePrice": 533000,
           "basePriceDate": "2026-11-24",
-          "upside": 22,
+          "upside": 17,
           "sourceUrl": "",
-          "reportTitle": "현대차 실적 개선 기대",
-          "reasonSummary": "현대차 실적 개선 기대. 키움증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 22.0%입니다. 2026-11-24 종가 대비 목표가 괴리는 22%입니다.",
+          "reportTitle": "SK 실적 개선 기대",
+          "reasonSummary": "SK 실적 개선 기대. NH투자증권가 매수 의견을 제시했고 현재가 기준 상승여력은 17.0%입니다. 2026-11-24 종가 대비 목표가 괴리는 17%입니다.",
           "reasonBullets": [
-            "키움증권가 2026-11-24에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 275,000원 대비 목표가는 335,500원입니다.",
-            "2026-11-24 종가 275,000원 대비 괴리는 22%입니다."
+            "NH투자증권가 2026-11-24에 매수 의견과 목표가를 제시했습니다.",
+            "현재가 533,000원 대비 목표가는 623,610원입니다.",
+            "2026-11-24 종가 533,000원 대비 괴리는 17%입니다."
           ],
           "performance": {
             "week1": {
@@ -2596,78 +2698,78 @@
         }
       ]
     },
-    "korea:005490": {
-      "ticker": "005490",
-      "name": "POSCO홀딩스",
+    "korea:006400": {
+      "ticker": "006400",
+      "name": "삼성SDI",
       "market": "korea",
       "latestReportDate": "2026-11-22",
-      "latestBroker": "키움증권",
-      "latestOpinion": "Buy",
-      "latestTargetPrice": 315675,
-      "latestCurrentPrice": 274500,
-      "latestBasePrice": 274500,
-      "avgUpside": 15,
+      "latestBroker": "NH투자증권",
+      "latestOpinion": "Trading Buy",
+      "latestTargetPrice": 602240,
+      "latestCurrentPrice": 470500,
+      "latestBasePrice": 470500,
+      "avgUpside": 28,
       "reportCount": 1,
-      "reasonSummary": "POSCO홀딩스 실적 개선 기대. 키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다. 2026-11-22 종가 대비 목표가 괴리는 15%입니다.",
+      "reasonSummary": "삼성SDI 실적 개선 기대. NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다. 2026-11-22 종가 대비 목표가 괴리는 28%입니다.",
       "reasonBullets": [
-        "키움증권가 2026-11-22에 Buy 의견과 목표가를 제시했습니다.",
-        "현재가 274,500원 대비 목표가는 315,675원입니다.",
-        "2026-11-22 종가 274,500원 대비 괴리는 15%입니다."
+        "NH투자증권가 2026-11-22에 Trading Buy 의견과 목표가를 제시했습니다.",
+        "현재가 470,500원 대비 목표가는 602,240원입니다.",
+        "2026-11-22 종가 470,500원 대비 괴리는 28%입니다."
       ],
       "investmentLogic": {
-        "summary": "POSCO홀딩스 실적 개선 기대",
+        "summary": "삼성SDI 실적 개선 기대",
         "bullets": [
-          "POSCO홀딩스 실적 개선 기대",
-          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
-          "키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다."
+          "삼성SDI 실적 개선 기대",
+          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
-          "키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다.",
-          "2026-11-22 종가 대비 목표가 괴리는 15%입니다."
+          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다.",
+          "2026-11-22 종가 대비 목표가 괴리는 28%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 274,500원 대비 목표가 315,675원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 470,500원 대비 목표가 602,240원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
-          "키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다.",
-          "2026-11-22 종가 대비 목표가 괴리는 15%입니다."
+          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다.",
+          "2026-11-22 종가 대비 목표가 괴리는 28%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
+        "summary": "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
         "bullets": [
-          "POSCO홀딩스 실적 개선 기대  POSCO홀딩스 실적 개선 기대.",
-          "키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다.",
-          "2026-11-22 종가 대비 목표가 괴리는 15%입니다."
+          "삼성SDI 실적 개선 기대  삼성SDI 실적 개선 기대.",
+          "NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다.",
+          "2026-11-22 종가 대비 목표가 괴리는 28%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-11-22",
-          "ticker": "005490",
-          "name": "POSCO홀딩스",
+          "ticker": "006400",
+          "name": "삼성SDI",
           "market": "korea",
-          "broker": "키움증권",
+          "broker": "NH투자증권",
           "analyst": "",
-          "opinion": "Buy",
-          "targetPrice": 315675,
-          "currentPrice": 274500,
-          "basePrice": 274500,
+          "opinion": "Trading Buy",
+          "targetPrice": 602240,
+          "currentPrice": 470500,
+          "basePrice": 470500,
           "basePriceDate": "2026-11-22",
-          "upside": 15,
+          "upside": 28,
           "sourceUrl": "",
-          "reportTitle": "POSCO홀딩스 실적 개선 기대",
-          "reasonSummary": "POSCO홀딩스 실적 개선 기대. 키움증권가 Buy 의견을 제시했고 현재가 기준 상승여력은 15.0%입니다. 2026-11-22 종가 대비 목표가 괴리는 15%입니다.",
+          "reportTitle": "삼성SDI 실적 개선 기대",
+          "reasonSummary": "삼성SDI 실적 개선 기대. NH투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 28.0%입니다. 2026-11-22 종가 대비 목표가 괴리는 28%입니다.",
           "reasonBullets": [
-            "키움증권가 2026-11-22에 Buy 의견과 목표가를 제시했습니다.",
-            "현재가 274,500원 대비 목표가는 315,675원입니다.",
-            "2026-11-22 종가 274,500원 대비 괴리는 15%입니다."
+            "NH투자증권가 2026-11-22에 Trading Buy 의견과 목표가를 제시했습니다.",
+            "현재가 470,500원 대비 목표가는 602,240원입니다.",
+            "2026-11-22 종가 470,500원 대비 괴리는 28%입니다."
           ],
           "performance": {
             "week1": {
@@ -2698,78 +2800,78 @@
         }
       ]
     },
-    "korea:066570": {
-      "ticker": "066570",
-      "name": "LG전자",
+    "korea:000660": {
+      "ticker": "000660",
+      "name": "SK하이닉스",
       "market": "korea",
       "latestReportDate": "2026-11-21",
-      "latestBroker": "신한투자증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 199383,
-      "latestCurrentPrice": 162100,
-      "latestBasePrice": 162100,
-      "avgUpside": 23,
+      "latestBroker": "KB증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 1591200,
+      "latestCurrentPrice": 1224000,
+      "latestBasePrice": 1224000,
+      "avgUpside": 30,
       "reportCount": 1,
-      "reasonSummary": "LG전자 실적 개선 기대. 신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다. 2026-11-21 종가 대비 목표가 괴리는 23%입니다.",
+      "reasonSummary": "SK하이닉스 실적 개선 기대. KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다. 2026-11-21 종가 대비 목표가 괴리는 30%입니다.",
       "reasonBullets": [
-        "신한투자증권가 2026-11-21에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 162,100원 대비 목표가는 199,383원입니다.",
-        "2026-11-21 종가 162,100원 대비 괴리는 23%입니다."
+        "KB증권가 2026-11-21에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 1,224,000원 대비 목표가는 1,591,200원입니다.",
+        "2026-11-21 종가 1,224,000원 대비 괴리는 30%입니다."
       ],
       "investmentLogic": {
-        "summary": "LG전자 실적 개선 기대",
+        "summary": "SK하이닉스 실적 개선 기대",
         "bullets": [
-          "LG전자 실적 개선 기대",
-          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다."
+          "SK하이닉스 실적 개선 기대",
+          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다.",
-          "2026-11-21 종가 대비 목표가 괴리는 23%입니다."
+          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다.",
+          "2026-11-21 종가 대비 목표가 괴리는 30%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 162,100원 대비 목표가 199,383원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 1,224,000원 대비 목표가 1,591,200원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다.",
-          "2026-11-21 종가 대비 목표가 괴리는 23%입니다."
+          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다.",
+          "2026-11-21 종가 대비 목표가 괴리는 30%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
+        "summary": "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
         "bullets": [
-          "LG전자 실적 개선 기대  LG전자 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다.",
-          "2026-11-21 종가 대비 목표가 괴리는 23%입니다."
+          "SK하이닉스 실적 개선 기대  SK하이닉스 실적 개선 기대.",
+          "KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다.",
+          "2026-11-21 종가 대비 목표가 괴리는 30%입니다."
         ]
       },
       "relatedReports": [
         {
           "date": "2026-11-21",
-          "ticker": "066570",
-          "name": "LG전자",
+          "ticker": "000660",
+          "name": "SK하이닉스",
           "market": "korea",
-          "broker": "신한투자증권",
+          "broker": "KB증권",
           "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 199383,
-          "currentPrice": 162100,
-          "basePrice": 162100,
+          "opinion": "적극매수",
+          "targetPrice": 1591200,
+          "currentPrice": 1224000,
+          "basePrice": 1224000,
           "basePriceDate": "2026-11-21",
-          "upside": 23,
+          "upside": 30,
           "sourceUrl": "",
-          "reportTitle": "LG전자 실적 개선 기대",
-          "reasonSummary": "LG전자 실적 개선 기대. 신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 23.0%입니다. 2026-11-21 종가 대비 목표가 괴리는 23%입니다.",
+          "reportTitle": "SK하이닉스 실적 개선 기대",
+          "reasonSummary": "SK하이닉스 실적 개선 기대. KB증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 30.0%입니다. 2026-11-21 종가 대비 목표가 괴리는 30%입니다.",
           "reasonBullets": [
-            "신한투자증권가 2026-11-21에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 162,100원 대비 목표가는 199,383원입니다.",
-            "2026-11-21 종가 162,100원 대비 괴리는 23%입니다."
+            "KB증권가 2026-11-21에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 1,224,000원 대비 목표가는 1,591,200원입니다.",
+            "2026-11-21 종가 1,224,000원 대비 괴리는 30%입니다."
           ],
           "performance": {
             "week1": {
@@ -2800,82 +2902,82 @@
         }
       ]
     },
-    "korea:055550": {
-      "ticker": "055550",
-      "name": "신한지주",
+    "korea:000270": {
+      "ticker": "000270",
+      "name": "기아",
       "market": "korea",
-      "latestReportDate": "2026-11-19",
-      "latestBroker": "신한투자증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 94392,
-      "latestCurrentPrice": 82800,
-      "latestBasePrice": 82800,
-      "avgUpside": 14,
+      "latestReportDate": "2026-11-20",
+      "latestBroker": "한국투자증권",
+      "latestOpinion": "적극매수",
+      "latestTargetPrice": 113988,
+      "latestCurrentPrice": 96600,
+      "latestBasePrice": 96600,
+      "avgUpside": 18,
       "reportCount": 1,
-      "reasonSummary": "신한지주 실적 개선 기대. 신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다. 2026-11-19 종가 대비 목표가 괴리는 14%입니다.",
+      "reasonSummary": "기아 실적 개선 기대. 한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다. 2026-11-20 종가 대비 목표가 괴리는 18%입니다.",
       "reasonBullets": [
-        "신한투자증권가 2026-11-19에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 82,800원 대비 목표가는 94,392원입니다.",
-        "2026-11-19 종가 82,800원 대비 괴리는 14%입니다."
+        "한국투자증권가 2026-11-20에 적극매수 의견과 목표가를 제시했습니다.",
+        "현재가 96,600원 대비 목표가는 113,988원입니다.",
+        "2026-11-20 종가 96,600원 대비 괴리는 18%입니다."
       ],
       "investmentLogic": {
-        "summary": "신한지주 실적 개선 기대",
+        "summary": "기아 실적 개선 기대",
         "bullets": [
-          "신한지주 실적 개선 기대",
-          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다."
+          "기아 실적 개선 기대",
+          "기아 실적 개선 기대  기아 실적 개선 기대.",
+          "한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다."
         ]
       },
       "estimateRevision": {
         "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
         "bullets": [
-          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다.",
-          "2026-11-19 종가 대비 목표가 괴리는 14%입니다."
+          "기아 실적 개선 기대  기아 실적 개선 기대.",
+          "한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다.",
+          "2026-11-20 종가 대비 목표가 괴리는 18%입니다."
         ],
         "signal": "up"
       },
       "valuation": {
-        "summary": "현재가 82,800원 대비 목표가 94,392원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
+        "summary": "현재가 96,600원 대비 목표가 113,988원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
         "bullets": [
-          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다.",
-          "2026-11-19 종가 대비 목표가 괴리는 14%입니다."
+          "기아 실적 개선 기대  기아 실적 개선 기대.",
+          "한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다.",
+          "2026-11-20 종가 대비 목표가 괴리는 18%입니다."
         ]
       },
       "sectorCycle": {
-        "summary": "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
+        "summary": "기아 실적 개선 기대  기아 실적 개선 기대.",
         "bullets": [
-          "신한지주 실적 개선 기대  신한지주 실적 개선 기대.",
-          "신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다.",
-          "2026-11-19 종가 대비 목표가 괴리는 14%입니다."
+          "기아 실적 개선 기대  기아 실적 개선 기대.",
+          "한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다.",
+          "2026-11-20 종가 대비 목표가 괴리는 18%입니다."
         ]
       },
       "relatedReports": [
         {
-          "date": "2026-11-19",
-          "ticker": "055550",
-          "name": "신한지주",
+          "date": "2026-11-20",
+          "ticker": "000270",
+          "name": "기아",
           "market": "korea",
-          "broker": "신한투자증권",
+          "broker": "한국투자증권",
           "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 94392,
-          "currentPrice": 82800,
-          "basePrice": 82800,
-          "basePriceDate": "2026-11-19",
-          "upside": 14,
+          "opinion": "적극매수",
+          "targetPrice": 113988,
+          "currentPrice": 96600,
+          "basePrice": 96600,
+          "basePriceDate": "2026-11-20",
+          "upside": 18,
           "sourceUrl": "",
-          "reportTitle": "신한지주 실적 개선 기대",
-          "reasonSummary": "신한지주 실적 개선 기대. 신한투자증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 14.0%입니다. 2026-11-19 종가 대비 목표가 괴리는 14%입니다.",
+          "reportTitle": "기아 실적 개선 기대",
+          "reasonSummary": "기아 실적 개선 기대. 한국투자증권가 적극매수 의견을 제시했고 현재가 기준 상승여력은 18.0%입니다. 2026-11-20 종가 대비 목표가 괴리는 18%입니다.",
           "reasonBullets": [
-            "신한투자증권가 2026-11-19에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 82,800원 대비 목표가는 94,392원입니다.",
-            "2026-11-19 종가 82,800원 대비 괴리는 14%입니다."
+            "한국투자증권가 2026-11-20에 적극매수 의견과 목표가를 제시했습니다.",
+            "현재가 96,600원 대비 목표가는 113,988원입니다.",
+            "2026-11-20 종가 96,600원 대비 괴리는 18%입니다."
           ],
           "performance": {
             "week1": {
-              "asOfDate": "2026-11-26",
+              "asOfDate": "2026-11-27",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -2883,7 +2985,7 @@
               "status": "unavailable"
             },
             "month1": {
-              "asOfDate": "2026-12-19",
+              "asOfDate": "2026-12-20",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,
@@ -2891,109 +2993,7 @@
               "status": "pending"
             },
             "month3": {
-              "asOfDate": "2027-02-17",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            }
-          }
-        }
-      ]
-    },
-    "korea:028260": {
-      "ticker": "028260",
-      "name": "삼성물산",
-      "market": "korea",
-      "latestReportDate": "2026-11-19",
-      "latestBroker": "삼성증권",
-      "latestOpinion": "Trading Buy",
-      "latestTargetPrice": 343360,
-      "latestCurrentPrice": 296000,
-      "latestBasePrice": 296000,
-      "avgUpside": 16,
-      "reportCount": 1,
-      "reasonSummary": "삼성물산 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다. 2026-11-19 종가 대비 목표가 괴리는 16%입니다.",
-      "reasonBullets": [
-        "삼성증권가 2026-11-19에 Trading Buy 의견과 목표가를 제시했습니다.",
-        "현재가 296,000원 대비 목표가는 343,360원입니다.",
-        "2026-11-19 종가 296,000원 대비 괴리는 16%입니다."
-      ],
-      "investmentLogic": {
-        "summary": "삼성물산 실적 개선 기대",
-        "bullets": [
-          "삼성물산 실적 개선 기대",
-          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
-          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다."
-        ]
-      },
-      "estimateRevision": {
-        "summary": "상향 신호입니다. 리포트 원문에서 추정치 관련 표현을 기준으로 판단했습니다.",
-        "bullets": [
-          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
-          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다.",
-          "2026-11-19 종가 대비 목표가 괴리는 16%입니다."
-        ],
-        "signal": "up"
-      },
-      "valuation": {
-        "summary": "현재가 296,000원 대비 목표가 343,360원가 제시돼 밸류에이션 여력을 확인할 수 있습니다.",
-        "bullets": [
-          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
-          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다.",
-          "2026-11-19 종가 대비 목표가 괴리는 16%입니다."
-        ]
-      },
-      "sectorCycle": {
-        "summary": "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
-        "bullets": [
-          "삼성물산 실적 개선 기대  삼성물산 실적 개선 기대.",
-          "삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다.",
-          "2026-11-19 종가 대비 목표가 괴리는 16%입니다."
-        ]
-      },
-      "relatedReports": [
-        {
-          "date": "2026-11-19",
-          "ticker": "028260",
-          "name": "삼성물산",
-          "market": "korea",
-          "broker": "삼성증권",
-          "analyst": "",
-          "opinion": "Trading Buy",
-          "targetPrice": 343360,
-          "currentPrice": 296000,
-          "basePrice": 296000,
-          "basePriceDate": "2026-11-19",
-          "upside": 16,
-          "sourceUrl": "",
-          "reportTitle": "삼성물산 실적 개선 기대",
-          "reasonSummary": "삼성물산 실적 개선 기대. 삼성증권가 Trading Buy 의견을 제시했고 현재가 기준 상승여력은 16.0%입니다. 2026-11-19 종가 대비 목표가 괴리는 16%입니다.",
-          "reasonBullets": [
-            "삼성증권가 2026-11-19에 Trading Buy 의견과 목표가를 제시했습니다.",
-            "현재가 296,000원 대비 목표가는 343,360원입니다.",
-            "2026-11-19 종가 296,000원 대비 괴리는 16%입니다."
-          ],
-          "performance": {
-            "week1": {
-              "asOfDate": "2026-11-26",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "unavailable"
-            },
-            "month1": {
-              "asOfDate": "2026-12-19",
-              "closePrice": 0,
-              "returnPct": 0,
-              "targetProgressPct": 0,
-              "success": false,
-              "status": "pending"
-            },
-            "month3": {
-              "asOfDate": "2027-02-17",
+              "asOfDate": "2027-02-18",
               "closePrice": 0,
               "returnPct": 0,
               "targetProgressPct": 0,

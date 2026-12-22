@@ -1,6 +1,22 @@
 {
   "ipos": [
     {
+      "id": "2367",
+      "name": "바이다",
+      "subscriptionStart": "2027-02-02",
+      "subscriptionEnd": "2027-02-03",
+      "confirmedPrice": null,
+      "priceBandLow": null,
+      "priceBandHigh": null,
+      "underwriter": "",
+      "competitionRatio": "NH투자증권",
+      "listingDate": null,
+      "refundDate": "2027-02-05",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2367&l=&page=1",
+      "status": "청약예정",
+      "calculator": null
+    },
+    {
       "id": "2363",
       "name": "피지티",
       "subscriptionStart": "2027-01-26",
@@ -157,7 +173,7 @@
       "listingDate": "2026-12-22",
       "refundDate": "2026-12-16",
       "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
-      "status": "상장예정",
+      "status": "상장완료",
       "calculator": null
     },
     {
@@ -458,29 +474,13 @@
       "priceBandHigh": null,
       "underwriter": "미래에셋증권",
       "competitionRatio": "1410.87:1",
-      "listingDate": "2026-10-30",
-      "refundDate": "2026-10-26",
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1",
-      "status": "상장완료",
-      "calculator": null
-    },
-    {
-      "id": "2322",
-      "name": "티앤이코리아",
-      "subscriptionStart": "2026-10-20",
-      "subscriptionEnd": "2026-10-21",
-      "confirmedPrice": 15300,
-      "priceBandLow": null,
-      "priceBandHigh": null,
-      "underwriter": "신한투자증권",
-      "competitionRatio": "1253.39:1",
       "listingDate": null,
       "refundDate": null,
-      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2322&l=&page=1",
+      "detailUrl": "https://www.38.co.kr/html/fund/?o=v&no=2328&l=&page=1",
       "status": "상장예정",
       "calculator": null
     }
   ],
-  "fetchedAt": "2026-12-21T20:42:03.128Z",
+  "fetchedAt": "2026-12-22T05:11:13.440Z",
   "totalCount": 30
 }
